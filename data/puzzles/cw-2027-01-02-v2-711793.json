@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cw-2027-01-02-v2-711793",
+  "news_date": "2027-01-02",
+  "grid": [
+    "######R##",
+    "####S#E#S",
+    "###BALLOT",
+    "#T##T#A#R",
+    "SUBSIDY#I",
+    "#N##R###K",
+    "#D#REMAKE",
+    "#R#######",
+    "CAPTAIN##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RELAY",
+      "clue": "Four-runner event decided by crisp baton handoffs",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] National sprint squad breaks track relay mark",
+        "url": "https://demo.dubdub-news.example/2027-01-02/sports-sprint-squad-relay",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SATIRE",
+      "clue": "Wry industry send-up claiming top festival jury honors",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Sharp media satire tops weekend festival awards",
+        "url": "https://demo.dubdub-news.example/2027-01-02/ent-media-satire-festival",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "STRIKE",
+      "clue": "Curling 88th-minute shot that sent the away side through",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Late corner strike lifts visitors into quarterfinals",
+        "url": "https://demo.dubdub-news.example/2027-01-02/sports-late-corner-strike",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "BALLOT",
+      "clue": "Voting form redesigned with larger type to avoid errors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] City redesigns mail-in ballot for clearer voter layout",
+        "url": "https://demo.dubdub-news.example/2027-01-02/ca-city-ballot-redesign",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TUNDRA",
+      "clue": "Frozen northern flats where creeping shrubs gain ground",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Biologists monitor shrub growth across northern tundra",
+        "url": "https://demo.dubdub-news.example/2027-01-02/other-northern-tundra-shrubs",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SUBSIDY",
+      "clue": "Public rebate helping apartment blocks install rooftop solar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Lawmakers extend solar subsidy for small apartments",
+        "url": "https://demo.dubdub-news.example/2027-01-02/ca-solar-subsidy-extension",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "REMAKE",
+      "clue": "Fresh take on a 1978 thriller built with miniatures",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Classic sci-fi remake wraps principal photography",
+        "url": "https://demo.dubdub-news.example/2027-01-02/ent-scifi-remake-wraps",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CAPTAIN",
+      "clue": "Skipper departing after 150 appearances for her country",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Outgoing captain retires after 150 international caps",
+        "url": "https://demo.dubdub-news.example/2027-01-02/sports-outgoing-captain-retires",
+        "published_date": "2027-01-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "8A",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "7A",
+          "guess": "REMAKE"
+        },
+        {
+          "word": "6A",
+          "guess": "SUBSIDY"
+        },
+        {
+          "word": "2D",
+          "guess": "SATIRE"
+        },
+        {
+          "word": "5D",
+          "guess": "TUNDRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DIRECT"
+        },
+        {
+          "word": "2D",
+          "guess": "SATIRE"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "1D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "6A",
+          "guess": "SUBSIDY"
+        },
+        {
+          "word": "5D",
+          "guess": "TUNDRA"
+        },
+        {
+          "word": "8A",
+          "guess": "SKATING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "6A",
+          "guess": "SUBSIDY"
+        },
+        {
+          "word": "5D",
+          "guess": "TUNDRA"
+        },
+        {
+          "word": "1D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "2D",
+          "guess": "SATIRE"
+        },
+        {
+          "word": "7A",
+          "guess": "REMAKE"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "8A",
+          "guess": "CAPTAIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

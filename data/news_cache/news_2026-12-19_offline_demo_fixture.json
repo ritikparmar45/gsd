@@ -1,0 +1,2538 @@
+{
+  "news_date": "2026-12-19",
+  "data_mode": "offline_demo_fixture",
+  "is_demo": true,
+  "articles": [
+    {
+      "answer": "DERBY",
+      "topic": "sports",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Local rivals draw fiercely contested city derby",
+      "summary": "Two neighboring football clubs split points after a stoppage-time equalizer.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-local-rivals-derby",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Big match played between two rival teams from the same city",
+        "medium": "Intense neighborhood fixture that ended level in stoppage time",
+        "hard": "Cross-town clash whose late equalizer stunned the home stand"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "RELAY",
+      "topic": "sports",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] National sprint squad breaks track relay mark",
+      "summary": "Four sprinters shaved half a second off the championship record with clean handoffs.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-sprint-squad-relay",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Team running race where athletes pass a baton to teammates",
+        "medium": "Four-runner event decided by crisp baton handoffs",
+        "hard": "Baton-passing contest where timing on the exchange won gold"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "COACH",
+      "topic": "sports",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Veteran coach signs three-year club extension",
+      "summary": "Management rewarded the tactical leader after consecutive playoff appearances.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-veteran-coach-extension",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Person who trains a sports team and calls plays from the sidelines",
+        "medium": "Sideline tactician awarded a three-year contract extension",
+        "hard": "Clipboard strategist retained after back-to-back postseason runs"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ARENA",
+      "topic": "sports",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Indoor arena opens ahead of winter basketball finals",
+      "summary": "The 16,000-seat venue features upgraded acoustic panels and LED courts.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-indoor-arena-opens",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Large indoor stadium where basketball games and concerts are held",
+        "medium": "Sixteen-thousand-seat venue hosting this winter's court finals",
+        "hard": "Covered bowl unveiled with luminous flooring for title games"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SERVE",
+      "topic": "sports",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Teenage finalist lands 22 aces with booming serve",
+      "summary": "Her opening stroke overwhelmed the top seed across straight sets.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-teen-finalist-serve",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Opening shot that starts every point in tennis",
+        "medium": "Point-starting stroke that produced twenty-two aces",
+        "hard": "First delivery from the baseline that kept the seed reeling"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "STRIKE",
+      "topic": "sports",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Late corner strike lifts visitors into quarterfinals",
+      "summary": "A curling right-footed effort found the top corner in the 88th minute.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-late-corner-strike",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Powerful kick at goal in soccer or bowling all ten pins down",
+        "medium": "Curling 88th-minute shot that sent the away side through",
+        "hard": "Upper-corner delivery late in regulation that settled the tie"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SPRINT",
+      "topic": "sports",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Hilltop cycling stage ends in chaotic bunch sprint",
+      "summary": "Three riders crossed almost simultaneously after a 200-meter dash.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-cycling-bunch-sprint",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Short, full-speed dash to the finish line",
+        "medium": "Two-hundred-meter dash deciding the cycling stage winner",
+        "hard": "Final-furlong charge leaving three cyclists in a photo finish"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TROPHY",
+      "topic": "sports",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Captain hoists championship trophy before packed crowd",
+      "summary": "Silverware returned to the harbor city for the first time in fourteen seasons.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-captain-hoists-trophy",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Cup or prize awarded to the winner of a tournament",
+        "medium": "Championship silverware hoisted after a fourteen-year wait",
+        "hard": "Polished prize held aloft once the final whistle sounded"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REFEREE",
+      "topic": "sports",
+      "familiarity": 0.79,
+      "source_title": "[DEMO] Match referee explains new video review rule",
+      "summary": "Officials will now announce overturned decisions directly over stadium speakers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-referee-video-rule",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official with a whistle who enforces the rules of a game",
+        "medium": "Pitch official tasked with announcing video review rulings",
+        "hard": "Whistle-blower whose mic'd calls clarify disputed incidents"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ROWING",
+      "topic": "sports",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Coastal rowing pair claims surprise regatta gold",
+      "summary": "The duo navigated choppy crosswinds to edge defending champions.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-coastal-rowing-gold",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Water sport where athletes propel a boat using oars",
+        "medium": "Oar-powered discipline conquered in choppy regatta winds",
+        "hard": "Synchronized bladework sport crowned in rough coastal swells"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "INNING",
+      "topic": "sports",
+      "familiarity": 0.74,
+      "source_title": "[DEMO] Pitcher retires the side in a spotless ninth inning",
+      "summary": "Three consecutive strikeouts preserved the narrow road victory.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-spotless-ninth-inning",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "One of nine regular scoring periods in a baseball game",
+        "medium": "Final frame closed out with three straight strikeouts",
+        "hard": "Game segment ended cleanly when the closer fanned the trio"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SEEDED",
+      "topic": "sports",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Returning champion enters open draw top seeded",
+      "summary": "Organizers ranked the bracket leaders based on year-long tour points.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-top-seeded-champion",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Ranked in advance so top tennis players don't meet in round one",
+        "medium": "Bracket-ranked using a full season of tour points",
+        "hard": "Given protected placement across the opening rounds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PODIUM",
+      "topic": "sports",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Young diver earns first world championship podium",
+      "summary": "A clean final twist secured third place behind two Olympic medalists.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-diver-first-podium",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Raised three-step stand where top three finishers receive prizes",
+        "medium": "Top-three finish earned on a clean final diving twist",
+        "hard": "Tiered platform reached with a bronze-clinching finale"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAPTAIN",
+      "topic": "sports",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Outgoing captain retires after 150 international caps",
+      "summary": "Teammates formed a guard of honor following the emotional farewell match.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-outgoing-captain-retires",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Player chosen to wear the armband and lead the team",
+        "medium": "Skipper departing after 150 appearances for her country",
+        "hard": "Armband wearer saluted with a guard of honor at farewell"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PENALTY",
+      "topic": "sports",
+      "familiarity": 0.77,
+      "source_title": "[DEMO] Goalkeeper saves stoppage-time penalty to steal point",
+      "summary": "A sharp low dive to the left kept the shot out of the net.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-keeper-saves-penalty",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Free shot from the spot after a foul inside the box",
+        "medium": "Stoppage-time spot kick denied by a diving left-hand stop",
+        "hard": "Twelve-yard punishment thwarted at the death by the keeper"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "VOLLEY",
+      "topic": "sports",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Midfielder hits leaping volley from edge of area",
+      "summary": "The ball never touched the grass before crashing beneath the crossbar.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-midfielder-leaping-volley",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Shot kicked or struck while the ball is still in midair",
+        "medium": "First-time airborne strike hammered beneath the crossbar",
+        "hard": "No-bounce effort connected on the drop from twenty yards"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHUKKA",
+      "topic": "sports",
+      "familiarity": 0.28,
+      "source_title": "[DEMO] Visitors dominate opening chukka at polo cup",
+      "summary": "Quick pony changes powered three unanswered goals in seven minutes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-polo-opening-chukka",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "One of the timed seven-minute playing periods in polo",
+        "medium": "Timed polo period featuring swift mount changes",
+        "hard": "Equine field interval lasting roughly seven and a half minutes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CADDIE",
+      "topic": "sports",
+      "familiarity": 0.44,
+      "source_title": "[DEMO] Veteran caddie credited for calm club pick on 18",
+      "summary": "A yardage adjustment helped the leader clear the fairway bunker safely.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-veteran-caddie-pick",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Assistant who carries a golfer's clubs and gives yardage advice",
+        "medium": "Bag carrier hailed for a smart iron choice at the finale",
+        "hard": "Fairway confidant whose wind read cleared the sand trap"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REGATTA",
+      "topic": "sports",
+      "familiarity": 0.36,
+      "source_title": "[DEMO] Autumn bay regatta draws forty sailing crews",
+      "summary": "Steady coastal gusts made tactical tacking essential around the buoys.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-autumn-bay-regatta",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Organized series of boat races held on a river, lake, or bay",
+        "medium": "Autumn series of races uniting forty sailing crews",
+        "hard": "Buoy-rounding maritime meet decided by brisk coastal gusts"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PARLAY",
+      "topic": "sports",
+      "familiarity": 0.32,
+      "source_title": "[DEMO] Analysts debate risk of multi-leg sports parlay",
+      "summary": "Combining separate match picks multiplies potential payouts along with variance.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-multi-leg-parlay",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Combined wager that requires every picked game to win",
+        "medium": "All-or-nothing multi-leg ticket linking separate matchups",
+        "hard": "Chained stake whose payout vanishes on a single upset"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "OSCAR",
+      "topic": "entertainment",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Indie editor takes home surprise Oscar statuette",
+      "summary": "The low-budget thriller edged major studio contenders in the film craft category.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-indie-editor-oscar",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Famous golden statuette given at the Academy Awards",
+        "medium": "Coveted film prize claimed by a low-budget thriller editor",
+        "hard": "Gilded Hollywood honor surprised out of studio hands"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DRAMA",
+      "topic": "entertainment",
+      "familiarity": 0.89,
+      "source_title": "[DEMO] Period drama leads streaming charts for fourth week",
+      "summary": "Viewers praised its layered dialogue and atmospheric costume work.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-period-drama-charts",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Serious movie or TV story focused on emotional conflict",
+        "medium": "Costumed series topping streaming charts all month",
+        "hard": "Character-driven genre dominating weekly viewing tallies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "OPERA",
+      "topic": "entertainment",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Modernized opera sells out historic city theater",
+      "summary": "Projection mapping transformed classic stage sets for younger audiences.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-modern-opera-sellout",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Stage play in which characters sing their lines with an orchestra",
+        "medium": "Sung theatrical work updated with live projection visuals",
+        "hard": "Lyric stage production reimagined with luminous backdrops"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "NOVEL",
+      "topic": "entertainment",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Debut mystery novel lands major studio film option",
+      "summary": "Producers acquired screen rights just six weeks after publication.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-debut-mystery-novel",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Long fictional book that tells a story",
+        "medium": "First-time mystery book quickly optioned for the screen",
+        "hard": "Prose fiction snapped up for adaptation weeks after release"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHORUS",
+      "topic": "entertainment",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Viral pop chorus fuels weekend dance challenge",
+      "summary": "Short-form clips lifted the catchy hook into top-ten charts overnight.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-viral-pop-chorus",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Repeated catchy part of a song that listeners sing along to",
+        "medium": "Infectious song hook propelling a weekend clip trend",
+        "hard": "Recurring refrain catapulting a track up the singles list"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAMEO",
+      "topic": "entertainment",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Director surprises fans with uncredited diner cameo",
+      "summary": "Sharp-eyed moviegoers spotted the filmmaker seated in the background booth.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-director-diner-cameo",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Brief surprise appearance by a famous person in a movie",
+        "medium": "Uncredited bit part that delighted sharp-eyed film fans",
+        "hard": "Fleeting background turn tucked into a diner scene"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BIOPIC",
+      "topic": "entertainment",
+      "familiarity": 0.74,
+      "source_title": "[DEMO] Composer biopic earns standing ovation at premiere",
+      "summary": "Critics highlighted the lead actor's piano performance and subtle restraint.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-composer-biopic-premiere",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Movie that dramatizes the real life story of a famous person",
+        "medium": "Life-story film about a composer greeted with loud applause",
+        "hard": "Portrait feature charting a real virtuoso's career"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ENCORE",
+      "topic": "entertainment",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Rock trio plays acoustic encore after power glitch",
+      "summary": "Fans sang along by phone light while engineers rebooted the stage rig.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-rock-trio-encore",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Extra song performed at the end of a concert for cheering fans",
+        "medium": "Unplugged closing number performed under phone lights",
+        "hard": "Bonus curtain-call turn delivered after an amp failure"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SITCOM",
+      "topic": "entertainment",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Workplace sitcom renewed for surprising ninth season",
+      "summary": "Strong replay views convinced executives to keep the cast together.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-workplace-sitcom-renewed",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Funny TV show centered on recurring characters and situations",
+        "medium": "Office comedy series ordered for a ninth run of episodes",
+        "hard": "Half-hour laugh staple saved by strong streaming replays"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CINEMA",
+      "topic": "entertainment",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Restored downtown cinema reopens with archival prints",
+      "summary": "Velvet seating and 70mm projection highlight the community revival.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-downtown-cinema-reopens",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Movie theater where films are projected onto a big screen",
+        "medium": "Revived downtown picture house screening 70mm prints",
+        "hard": "Velvet-seated palace welcoming celluloid buffs back"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SATIRE",
+      "topic": "entertainment",
+      "familiarity": 0.68,
+      "source_title": "[DEMO] Sharp media satire tops weekend festival awards",
+      "summary": "Jury members praised the screenplay's biting humor and crisp pacing.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-media-satire-festival",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Comedy that uses irony and wit to poke fun at society or politics",
+        "medium": "Wry industry send-up claiming top festival jury honors",
+        "hard": "Barbed script using ridicule to skewer media habits"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LYRICS",
+      "topic": "entertainment",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Handwritten lyrics fetch record sum at music auction",
+      "summary": "The notebook page includes early edits to a classic 1980s ballad.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-handwritten-lyrics-auction",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Words of a song written to be sung to music",
+        "medium": "Drafted ballad words auctioned in an original notebook",
+        "hard": "Crossed-out verses snapped up by collectors for a record"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BALLAD",
+      "topic": "entertainment",
+      "familiarity": 0.75,
+      "source_title": "[DEMO] Stripped-down piano ballad debuts at number one",
+      "summary": "Minimal percussion put full focus on the vocalist's storytelling.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-piano-ballad-debut",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Slow, emotional song that often tells a heartfelt story",
+        "medium": "Sparse keyboard tune soaring straight to the top slot",
+        "hard": "Measured storytelling number driven mainly by voice and keys"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REMAKE",
+      "topic": "entertainment",
+      "familiarity": 0.79,
+      "source_title": "[DEMO] Classic sci-fi remake wraps principal photography",
+      "summary": "Production updates the 1978 thriller with practical miniature effects.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-scifi-remake-wraps",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "New movie version of an older film",
+        "medium": "Fresh take on a 1978 thriller built with miniatures",
+        "hard": "Second staging of an archival sci-fi tale just wrapped"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SCRIPT",
+      "topic": "entertainment",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Tight thriller script wins screenwriting fellowship",
+      "summary": "Readers admired its taut dialogue and surprising final-act turn.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-thriller-script-wins",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Written text of dialogue and directions used to make a film",
+        "medium": "Taut screenplay honored by an annual writers' fellowship",
+        "hard": "Blueprint of spoken lines lauded for a late twist"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "MATINEE",
+      "topic": "entertainment",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Classic stage matinee adds family ticket bundle",
+      "summary": "Weekend afternoon shows aim to draw first-time theatergoers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-stage-matinee-bundle",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Afternoon movie screening or live theater performance",
+        "medium": "Daytime stage showing pitching new family passes",
+        "hard": "Pre-dusk curtain call priced to lure newcomers"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "AUTEUR",
+      "topic": "entertainment",
+      "familiarity": 0.3,
+      "source_title": "[DEMO] Retrospective honors reclusive European auteur",
+      "summary": "Twelve signature films demonstrate total personal control over tone and framing.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-european-auteur-retrospective",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Film director recognized as the singular artistic author of a movie",
+        "medium": "Visionary filmmaker saluted with a twelve-film showcase",
+        "hard": "Personal-stamp director whose framing marks every frame"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "INGENUE",
+      "topic": "entertainment",
+      "familiarity": 0.25,
+      "source_title": "[DEMO] Newcomer cast as witty ingenue in Broadway revival",
+      "summary": "Audition tapes won over critics seeking fresh stage energy.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-broadway-ingenue-revival",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Young, innocent female character type in classic theater",
+        "medium": "Fresh-faced stage role awarded to a rising newcomer",
+        "hard": "Stock theatrical part blending candor with youth"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LIBRETTO",
+      "topic": "entertainment",
+      "familiarity": 0.26,
+      "source_title": "[DEMO] Playwright pens modern libretto for chamber premiere",
+      "summary": "Shorter scenes keep the narrative moving smoothly between arias.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-modern-libretto-premiere",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Written text or book of words sung in an opera",
+        "medium": "Dramatic text linking arias in a chamber premiere",
+        "hard": "Playwright's scored text guiding sung scenes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PROLOGUE",
+      "topic": "entertainment",
+      "familiarity": 0.48,
+      "source_title": "[DEMO] Fantasy series opens with bold ten-minute prologue",
+      "summary": "The wordless sequence sets up the kingdom's rivalry before title cards.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-fantasy-series-prologue",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Introductory section that comes before the main story begins",
+        "medium": "Ten-minute opening segment preceding the main title cards",
+        "hard": "Curtain-raising preamble staging an ancient feud"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TREATY",
+      "topic": "current_affairs",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Coastal nations sign plastic-reduction maritime treaty",
+      "summary": "Twelve capitals endorsed binding targets to curb ocean packaging waste.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-maritime-plastic-treaty",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Formal written agreement signed between independent countries",
+        "medium": "Binding international pact aimed at curbing ocean plastics",
+        "hard": "Multilateral accord ratified across twelve coastal capitals"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TARIFF",
+      "topic": "current_affairs",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Ministers review steel tariff ahead of trade summit",
+      "summary": "Exporters warned that steeper border duties could ripple through auto prices.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-steel-tariff-summit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Tax charged by a government on imported goods",
+        "medium": "Border duty on imported steel under pre-summit review",
+        "hard": "Customs levy worrying auto suppliers before trade talks"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SENATE",
+      "topic": "current_affairs",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Upper senate clears clean-grid funding bill late Friday",
+      "summary": "Bipartisan amendments secured money for rural transmission upgrades.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-senate-clean-grid-bill",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Upper legislative chamber that debates and votes on laws",
+        "medium": "Lawmaking chamber advancing a rural power-grid package",
+        "hard": "Red-tape-trimming upper house passing Friday's energy vote"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SUMMIT",
+      "topic": "current_affairs",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Leaders set agenda for annual climate finance summit",
+      "summary": "Delegations plan talks on adaptation funds and clean-energy loans.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-climate-finance-summit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "High-level meeting attended by heads of government",
+        "medium": "Top-level diplomatic gathering focused on green financing",
+        "hard": "Heads-of-state conclave mapping adaptation loan pools"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BALLOT",
+      "topic": "current_affairs",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] City redesigns mail-in ballot for clearer voter layout",
+      "summary": "Election clerks tested larger fonts to cut down on accidental mismarks.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-city-ballot-redesign",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Slip or form used to cast a vote in an election",
+        "medium": "Voting form redesigned with larger type to avoid errors",
+        "hard": "Official slip tested by clerks to trim mismarked returns"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CENSUS",
+      "topic": "current_affairs",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] National census shifts digital forms to boost response",
+      "summary": "Analysts expect faster population tabulations across growing metro belts.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-digital-census-forms",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official government count of a country's population",
+        "medium": "Population tally moving online to lift reply rates",
+        "hard": "Demographic survey accelerating urban growth counts"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ASYLUM",
+      "topic": "current_affairs",
+      "familiarity": 0.7,
+      "source_title": "[DEMO] Court clarifies rules for expedited asylum appeals",
+      "summary": "Judges required written notices explaining hearing timelines clearly.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-asylum-appeals-rules",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Legal protection granted to refugees fleeing danger abroad",
+        "medium": "Refugee protection status central to a new appeals ruling",
+        "hard": "Cross-border sanctuary whose hearing notices face scrutiny"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "VOTERS",
+      "topic": "current_affairs",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Early voters set record pace in municipal runoff",
+      "summary": "Extended Saturday hours kept neighborhood polling lines moving steadily.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-early-voters-runoff",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Citizens who cast choices in a political election",
+        "medium": "Electorate members turning out early for the city runoff",
+        "hard": "Ballot-casters lining up on Saturday in record volume"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "QUORUM",
+      "topic": "current_affairs",
+      "familiarity": 0.45,
+      "source_title": "[DEMO] Council adjourns after failing to reach full quorum",
+      "summary": "Delayed regional flights left two seats shy of the required attendance.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-council-misses-quorum",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Minimum number of members needed to hold an official vote",
+        "medium": "Attendance threshold missed after delayed flights stalled travel",
+        "hard": "Minimum headcount required before the gavel can pass bills"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "STIPEND",
+      "topic": "current_affairs",
+      "familiarity": 0.48,
+      "source_title": "[DEMO] State approves training stipend for rural nurses",
+      "summary": "Monthly living payments aim to curb clinic staffing shortages.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-rural-nurses-stipend",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Fixed regular payment given to support training or public work",
+        "medium": "Monthly allowance funding clinicians entering rural care",
+        "hard": "Targeted living grant crafted to ease clinic vacancies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SUBSIDY",
+      "topic": "current_affairs",
+      "familiarity": 0.66,
+      "source_title": "[DEMO] Lawmakers extend solar subsidy for small apartments",
+      "summary": "Building cooperatives can claim rebates on rooftop panel installations.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-solar-subsidy-extension",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Financial support paid by government to lower costs",
+        "medium": "Public rebate helping apartment blocks install rooftop solar",
+        "hard": "Treasury offset trimming installation costs for co-ops"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "EMBARGO",
+      "topic": "current_affairs",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Bloc weighs partial embargo on restricted chip gear",
+      "summary": "Diplomatic panels debated licensing carve-outs for legacy equipment.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-partial-chip-embargo",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official government ban halting trade with another country",
+        "medium": "Export freeze proposed for sensitive semiconductor tools",
+        "hard": "Trade restriction weighed with legacy-gear exemptions"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHARTER",
+      "topic": "current_affairs",
+      "familiarity": 0.69,
+      "source_title": "[DEMO] Harbor city updates ethics charter after audit",
+      "summary": "New disclosure schedules cover municipal contractors and advisory boards.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-city-ethics-charter",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Founding written document outlining rights and governance rules",
+        "medium": "Municipal rulebook revised with stricter contractor disclosures",
+        "hard": "Governing compact tightened following a civic audit"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DEBT",
+      "topic": "current_affairs",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Finance chiefs draft framework to restructure national debt",
+      "summary": "Extended maturities give developing borrowers breathing room for clinics.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-national-debt-framework",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Money owed by a person, business, or government to lenders",
+        "medium": "Sovereign obligations slated for longer repayment windows",
+        "hard": "Public ledger balance eased through extended maturities"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DEFICIT",
+      "topic": "current_affairs",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Central report shows narrower annual trade deficit",
+      "summary": "Stronger agricultural exports trimmed the gap with overseas suppliers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-narrower-trade-deficit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Shortfall occurring when spending or imports exceed income",
+        "medium": "Trade gap narrowed by resilient agricultural exports",
+        "hard": "Ledger shortfall reduced as overseas shipments climbed"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CONSUL",
+      "topic": "current_affairs",
+      "familiarity": 0.42,
+      "source_title": "[DEMO] New port consul expands passport services for travelers",
+      "summary": "Extended morning counters cut emergency renewal wait times in half.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-port-consul-services",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Diplomatic official stationed abroad to assist citizens",
+        "medium": "Foreign-post envoy speeding up emergency passport renewals",
+        "hard": "Overseas representative overseeing citizen aid at the port"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DETENTE",
+      "topic": "current_affairs",
+      "familiarity": 0.28,
+      "source_title": "[DEMO] Observers note cautious detente after hotline restart",
+      "summary": "Direct military-to-military channels reopened after a two-year pause.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-cautious-detente-hotline",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Easing of strained political tensions between rival nations",
+        "medium": "Thaw in frosty ties signaled by a reopened hotline",
+        "hard": "Diplomatic relaxation following two silent years"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAUCUS",
+      "topic": "current_affairs",
+      "familiarity": 0.46,
+      "source_title": "[DEMO] Regional party caucus drafts winter housing platform",
+      "summary": "Local delegates debated zoning reforms inside crowded school gyms.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-party-caucus-housing",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Closed meeting where political party members pick policies",
+        "medium": "Delegate gathering hammering out local zoning proposals",
+        "hard": "Gymnasium assembly shaping a party's policy slate"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CADRE",
+      "topic": "current_affairs",
+      "familiarity": 0.27,
+      "source_title": "[DEMO] Ministry trains small cadre of disaster-response auditors",
+      "summary": "Specialists will verify emergency supply delivery across flood zones.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-disaster-auditors-cadre",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Compact core group of trained specialists or organizers",
+        "medium": "Tight-knit unit tasked with auditing flood-zone relief",
+        "hard": "Trained nucleus deployed to inspect crisis supply lines"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SOLAR",
+      "topic": "other",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Desert solar microgrid cuts village diesel use by 80%",
+      "summary": "Battery banks store midday sunshine to keep clinics powered overnight.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-desert-solar-microgrid",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Clean renewable energy captured directly from sunlight",
+        "medium": "Sunlight-driven power network slashing desert fuel demand",
+        "hard": "Helio-powered grid keeping rural clinics lit after dusk"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ORBIT",
+      "topic": "other",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Weather satellite enters polar orbit ahead of storm season",
+      "summary": "Controllers confirmed steady telemetry after the final thruster burn.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-weather-satellite-orbit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Curved path a satellite or planet travels around Earth or a star",
+        "medium": "Polar loop achieved after a final satellite thruster burn",
+        "hard": "Gravitational track entered ahead of peak cyclone tracking"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "COMET",
+      "topic": "other",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Backyard observers track bright green comet at dawn",
+      "summary": "Icy dust venting near perihelion produced a crisp glowing tail.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-green-comet-dawn",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Icy space object that develops a bright tail near the sun",
+        "medium": "Dawn visitor venting gas into a glowing greenish trail",
+        "hard": "Perihelion wanderer sweeping frost across eastern skies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LASER",
+      "topic": "other",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Optical laser link beams crisp data between moon test rigs",
+      "summary": "Light pulses delivered ten times the bandwidth of legacy radio dishes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-optical-laser-link",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Device that emits a narrow, focused beam of intense light",
+        "medium": "Focused light beam boosting deep-space data throughput",
+        "hard": "Coherent optical channel eclipsing legacy radio links"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ROBOT",
+      "topic": "other",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Orchard robot picks ripe apples without bruising fruit",
+      "summary": "Soft silicone grippers and vision cameras guide gentle nighttime harvests.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-orchard-robot-harvest",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Programmable machine built to perform physical tasks automatically",
+        "medium": "Soft-gripper harvester gathering fruit overnight without bruises",
+        "hard": "Camera-guided mechanical picker gliding down orchard rows"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CORAL",
+      "topic": "other",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Marine team transplants heat-hardy coral onto reef",
+      "summary": "Divers anchored nursery fragments to restore shelter for juvenile fish.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-heat-hardy-coral",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Colorful reef-building organism living in warm ocean waters",
+        "medium": "Warmth-tolerant reef stock seeded to shelter young fish",
+        "hard": "Calcareous colony replanted by divers on bleached beds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PRISM",
+      "topic": "other",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Museum installs giant glass prism in sunlit atrium",
+      "summary": "Morning rays cast moving spectrum bands across the marble stairwell.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-museum-glass-prism",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Clear glass triangle that splits white light into a rainbow",
+        "medium": "Triangular optic throwing color bands across museum stairs",
+        "hard": "Refractive wedge turning atrium daylight into a spectrum"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "QUARTZ",
+      "topic": "other",
+      "familiarity": 0.64,
+      "source_title": "[DEMO] Geologists find clear quartz veins beneath alpine tunnel",
+      "summary": "Tunnel crews paused boring briefly to catalog the sparkling mineral pocket.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-alpine-quartz-veins",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Hard glassy mineral common in sand, crystals, and watches",
+        "medium": "Crystalline mineral pocket cataloged under an alpine bore",
+        "hard": "Silica-rich formation halting tunnel excavation briefly"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TUNNEL",
+      "topic": "other",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Twin rail tunnel links commuter towns twenty minutes faster",
+      "summary": "Safety engineers completed ventilation tests prior to opening day.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-rail-tunnel-commuters",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Underground passage built for trains, cars, or pedestrians",
+        "medium": "Bored rail corridor trimming twenty minutes off commutes",
+        "hard": "Subterranean tube cleared by ventilation trials"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "FOSSIL",
+      "topic": "other",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Rare winged fossil uncovered along coastal chalk cliff",
+      "summary": "Paleontologists brushed away fine silt to reveal intact bone contours.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-coastal-winged-fossil",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Preserved ancient remains of a plant or animal turned to rock",
+        "medium": "Winged prehistoric trace brushed free from chalk cliffs",
+        "hard": "Stone-bound relic revealing delicate ancient wings"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DRONE",
+      "topic": "other",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Delivery drone drops vaccines to remote mountain clinic",
+      "summary": "Automated parachutes lowered temperature-controlled boxes safely.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-vaccine-delivery-drone",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Small pilotless flying craft controlled remotely or automatically",
+        "medium": "Uncrewed aircraft parachuting chilled medicine uphill",
+        "hard": "Autonomous rotorcraft serving isolated highland clinics"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BATTERY",
+      "topic": "other",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Sodium battery prototype handles subzero town tests",
+      "summary": "Cold-weather cycling kept 92% capacity across five hundred recharges.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-sodium-battery-test",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Device that stores chemical energy and powers phones or EVs",
+        "medium": "Cold-ready storage cell retaining charge below freezing",
+        "hard": "Sodium-based power pack surviving five hundred icy cycles"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CIPHER",
+      "topic": "other",
+      "familiarity": 0.45,
+      "source_title": "[DEMO] Archivists crack wartime cipher hidden in postcard",
+      "summary": "Letter-shift patterns matched a merchant ledger from 1942.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-wartime-cipher-cracked",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Secret code system used to scramble a private message",
+        "medium": "Encoded postcard solved beside a 1942 ledger",
+        "hard": "Masked script cracked through shifted-letter clues"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "NEBULA",
+      "topic": "other",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Infrared telescope maps dusty star-forming nebula",
+      "summary": "Deep exposures reveal bright knots where newborn planets may coalesce.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-star-forming-nebula",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Giant glowing cloud of gas and dust in outer space",
+        "medium": "Dusty cosmic nursery mapped in sharp infrared detail",
+        "hard": "Interstellar veil cradling knots of fledgling worlds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TUNDRA",
+      "topic": "other",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Biologists monitor shrub growth across northern tundra",
+      "summary": "Sensors track seasonal soil thaw across twenty-five field stations.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-northern-tundra-shrubs",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Cold, treeless Arctic plain with permanently frozen soil",
+        "medium": "Frozen northern flats where creeping shrubs gain ground",
+        "hard": "Treeless permafrost belt wired with thaw sensors"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "MYCELIUM",
+      "topic": "other",
+      "familiarity": 0.3,
+      "source_title": "[DEMO] Packaging firm scales compostable mycelium foam",
+      "summary": "Fungal root networks bind agricultural husks into protective corners.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-mycelium-packaging-foam",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Thread-like root network formed underground by mushrooms and fungi",
+        "medium": "Fungal web molded with farm husks into green shipping foam",
+        "hard": "Subterranean filament mat replacing molded plastic corners"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BASALT",
+      "topic": "other",
+      "familiarity": 0.34,
+      "source_title": "[DEMO] Volcanic basalt columns draw geologists to coastal quarry",
+      "summary": "Hexagonal cooling fractures reveal ancient lava flow depth.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-volcanic-basalt-columns",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Dark, fine-grained volcanic rock formed from cooled lava",
+        "medium": "Columnar volcanic stone displaying hexagonal fractures",
+        "hard": "Mafic rock pillar marking an ancient cooled flow"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ESTUARY",
+      "topic": "other",
+      "familiarity": 0.42,
+      "source_title": "[DEMO] Migratory birds return early to restored tidal estuary",
+      "summary": "Breached dikes allowed brackish grasses to shelter nesting pairs.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-tidal-estuary-birds",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Wide river mouth where fresh river water meets salty ocean tides",
+        "medium": "Brackish tidal mouth welcoming returning migratory flocks",
+        "hard": "Tide-washed river outlet reborn behind breached dikes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ALBEDO",
+      "topic": "other",
+      "familiarity": 0.24,
+      "source_title": "[DEMO] Cool-roof paint raises urban albedo in pilot district",
+      "summary": "Reflective white coatings lowered peak rooftop temperatures sharply.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-urban-albedo-paint",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Scientific measure of how much sunlight a surface reflects back",
+        "medium": "Reflectivity metric boosted by bright city rooftop coatings",
+        "hard": "Bounce-back ratio raised across whitewashed pilot blocks"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "APIARY",
+      "topic": "other",
+      "familiarity": 0.32,
+      "source_title": "[DEMO] Rooftop apiary thrives beside botanical conservatory",
+      "summary": "Pollinators harvested clover nectar across twelve wooden hive boxes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-rooftop-apiary-hives",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Place or yard where rows of beehives are kept",
+        "medium": "Rooftop hive collection thriving next to city glasshouses",
+        "hard": "Wooden colony yard buzzing over nearby clover beds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    }
+  ],
+  "candidates": [
+    {
+      "answer": "DERBY",
+      "topic": "sports",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Local rivals draw fiercely contested city derby",
+      "summary": "Two neighboring football clubs split points after a stoppage-time equalizer.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-local-rivals-derby",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Big match played between two rival teams from the same city",
+        "medium": "Intense neighborhood fixture that ended level in stoppage time",
+        "hard": "Cross-town clash whose late equalizer stunned the home stand"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "RELAY",
+      "topic": "sports",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] National sprint squad breaks track relay mark",
+      "summary": "Four sprinters shaved half a second off the championship record with clean handoffs.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-sprint-squad-relay",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Team running race where athletes pass a baton to teammates",
+        "medium": "Four-runner event decided by crisp baton handoffs",
+        "hard": "Baton-passing contest where timing on the exchange won gold"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "COACH",
+      "topic": "sports",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Veteran coach signs three-year club extension",
+      "summary": "Management rewarded the tactical leader after consecutive playoff appearances.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-veteran-coach-extension",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Person who trains a sports team and calls plays from the sidelines",
+        "medium": "Sideline tactician awarded a three-year contract extension",
+        "hard": "Clipboard strategist retained after back-to-back postseason runs"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ARENA",
+      "topic": "sports",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Indoor arena opens ahead of winter basketball finals",
+      "summary": "The 16,000-seat venue features upgraded acoustic panels and LED courts.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-indoor-arena-opens",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Large indoor stadium where basketball games and concerts are held",
+        "medium": "Sixteen-thousand-seat venue hosting this winter's court finals",
+        "hard": "Covered bowl unveiled with luminous flooring for title games"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SERVE",
+      "topic": "sports",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Teenage finalist lands 22 aces with booming serve",
+      "summary": "Her opening stroke overwhelmed the top seed across straight sets.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-teen-finalist-serve",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Opening shot that starts every point in tennis",
+        "medium": "Point-starting stroke that produced twenty-two aces",
+        "hard": "First delivery from the baseline that kept the seed reeling"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "STRIKE",
+      "topic": "sports",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Late corner strike lifts visitors into quarterfinals",
+      "summary": "A curling right-footed effort found the top corner in the 88th minute.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-late-corner-strike",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Powerful kick at goal in soccer or bowling all ten pins down",
+        "medium": "Curling 88th-minute shot that sent the away side through",
+        "hard": "Upper-corner delivery late in regulation that settled the tie"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SPRINT",
+      "topic": "sports",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Hilltop cycling stage ends in chaotic bunch sprint",
+      "summary": "Three riders crossed almost simultaneously after a 200-meter dash.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-cycling-bunch-sprint",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Short, full-speed dash to the finish line",
+        "medium": "Two-hundred-meter dash deciding the cycling stage winner",
+        "hard": "Final-furlong charge leaving three cyclists in a photo finish"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TROPHY",
+      "topic": "sports",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Captain hoists championship trophy before packed crowd",
+      "summary": "Silverware returned to the harbor city for the first time in fourteen seasons.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-captain-hoists-trophy",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Cup or prize awarded to the winner of a tournament",
+        "medium": "Championship silverware hoisted after a fourteen-year wait",
+        "hard": "Polished prize held aloft once the final whistle sounded"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REFEREE",
+      "topic": "sports",
+      "familiarity": 0.79,
+      "source_title": "[DEMO] Match referee explains new video review rule",
+      "summary": "Officials will now announce overturned decisions directly over stadium speakers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-referee-video-rule",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official with a whistle who enforces the rules of a game",
+        "medium": "Pitch official tasked with announcing video review rulings",
+        "hard": "Whistle-blower whose mic'd calls clarify disputed incidents"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ROWING",
+      "topic": "sports",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Coastal rowing pair claims surprise regatta gold",
+      "summary": "The duo navigated choppy crosswinds to edge defending champions.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-coastal-rowing-gold",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Water sport where athletes propel a boat using oars",
+        "medium": "Oar-powered discipline conquered in choppy regatta winds",
+        "hard": "Synchronized bladework sport crowned in rough coastal swells"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "INNING",
+      "topic": "sports",
+      "familiarity": 0.74,
+      "source_title": "[DEMO] Pitcher retires the side in a spotless ninth inning",
+      "summary": "Three consecutive strikeouts preserved the narrow road victory.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-spotless-ninth-inning",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "One of nine regular scoring periods in a baseball game",
+        "medium": "Final frame closed out with three straight strikeouts",
+        "hard": "Game segment ended cleanly when the closer fanned the trio"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SEEDED",
+      "topic": "sports",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Returning champion enters open draw top seeded",
+      "summary": "Organizers ranked the bracket leaders based on year-long tour points.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-top-seeded-champion",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Ranked in advance so top tennis players don't meet in round one",
+        "medium": "Bracket-ranked using a full season of tour points",
+        "hard": "Given protected placement across the opening rounds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PODIUM",
+      "topic": "sports",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Young diver earns first world championship podium",
+      "summary": "A clean final twist secured third place behind two Olympic medalists.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-diver-first-podium",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Raised three-step stand where top three finishers receive prizes",
+        "medium": "Top-three finish earned on a clean final diving twist",
+        "hard": "Tiered platform reached with a bronze-clinching finale"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAPTAIN",
+      "topic": "sports",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Outgoing captain retires after 150 international caps",
+      "summary": "Teammates formed a guard of honor following the emotional farewell match.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-outgoing-captain-retires",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Player chosen to wear the armband and lead the team",
+        "medium": "Skipper departing after 150 appearances for her country",
+        "hard": "Armband wearer saluted with a guard of honor at farewell"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PENALTY",
+      "topic": "sports",
+      "familiarity": 0.77,
+      "source_title": "[DEMO] Goalkeeper saves stoppage-time penalty to steal point",
+      "summary": "A sharp low dive to the left kept the shot out of the net.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-keeper-saves-penalty",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Free shot from the spot after a foul inside the box",
+        "medium": "Stoppage-time spot kick denied by a diving left-hand stop",
+        "hard": "Twelve-yard punishment thwarted at the death by the keeper"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "VOLLEY",
+      "topic": "sports",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Midfielder hits leaping volley from edge of area",
+      "summary": "The ball never touched the grass before crashing beneath the crossbar.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-midfielder-leaping-volley",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Shot kicked or struck while the ball is still in midair",
+        "medium": "First-time airborne strike hammered beneath the crossbar",
+        "hard": "No-bounce effort connected on the drop from twenty yards"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHUKKA",
+      "topic": "sports",
+      "familiarity": 0.28,
+      "source_title": "[DEMO] Visitors dominate opening chukka at polo cup",
+      "summary": "Quick pony changes powered three unanswered goals in seven minutes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-polo-opening-chukka",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "One of the timed seven-minute playing periods in polo",
+        "medium": "Timed polo period featuring swift mount changes",
+        "hard": "Equine field interval lasting roughly seven and a half minutes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CADDIE",
+      "topic": "sports",
+      "familiarity": 0.44,
+      "source_title": "[DEMO] Veteran caddie credited for calm club pick on 18",
+      "summary": "A yardage adjustment helped the leader clear the fairway bunker safely.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-veteran-caddie-pick",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Assistant who carries a golfer's clubs and gives yardage advice",
+        "medium": "Bag carrier hailed for a smart iron choice at the finale",
+        "hard": "Fairway confidant whose wind read cleared the sand trap"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REGATTA",
+      "topic": "sports",
+      "familiarity": 0.36,
+      "source_title": "[DEMO] Autumn bay regatta draws forty sailing crews",
+      "summary": "Steady coastal gusts made tactical tacking essential around the buoys.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-autumn-bay-regatta",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Organized series of boat races held on a river, lake, or bay",
+        "medium": "Autumn series of races uniting forty sailing crews",
+        "hard": "Buoy-rounding maritime meet decided by brisk coastal gusts"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PARLAY",
+      "topic": "sports",
+      "familiarity": 0.32,
+      "source_title": "[DEMO] Analysts debate risk of multi-leg sports parlay",
+      "summary": "Combining separate match picks multiplies potential payouts along with variance.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/sports-multi-leg-parlay",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Combined wager that requires every picked game to win",
+        "medium": "All-or-nothing multi-leg ticket linking separate matchups",
+        "hard": "Chained stake whose payout vanishes on a single upset"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "OSCAR",
+      "topic": "entertainment",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Indie editor takes home surprise Oscar statuette",
+      "summary": "The low-budget thriller edged major studio contenders in the film craft category.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-indie-editor-oscar",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Famous golden statuette given at the Academy Awards",
+        "medium": "Coveted film prize claimed by a low-budget thriller editor",
+        "hard": "Gilded Hollywood honor surprised out of studio hands"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DRAMA",
+      "topic": "entertainment",
+      "familiarity": 0.89,
+      "source_title": "[DEMO] Period drama leads streaming charts for fourth week",
+      "summary": "Viewers praised its layered dialogue and atmospheric costume work.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-period-drama-charts",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Serious movie or TV story focused on emotional conflict",
+        "medium": "Costumed series topping streaming charts all month",
+        "hard": "Character-driven genre dominating weekly viewing tallies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "OPERA",
+      "topic": "entertainment",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Modernized opera sells out historic city theater",
+      "summary": "Projection mapping transformed classic stage sets for younger audiences.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-modern-opera-sellout",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Stage play in which characters sing their lines with an orchestra",
+        "medium": "Sung theatrical work updated with live projection visuals",
+        "hard": "Lyric stage production reimagined with luminous backdrops"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "NOVEL",
+      "topic": "entertainment",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Debut mystery novel lands major studio film option",
+      "summary": "Producers acquired screen rights just six weeks after publication.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-debut-mystery-novel",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Long fictional book that tells a story",
+        "medium": "First-time mystery book quickly optioned for the screen",
+        "hard": "Prose fiction snapped up for adaptation weeks after release"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHORUS",
+      "topic": "entertainment",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Viral pop chorus fuels weekend dance challenge",
+      "summary": "Short-form clips lifted the catchy hook into top-ten charts overnight.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-viral-pop-chorus",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Repeated catchy part of a song that listeners sing along to",
+        "medium": "Infectious song hook propelling a weekend clip trend",
+        "hard": "Recurring refrain catapulting a track up the singles list"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAMEO",
+      "topic": "entertainment",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Director surprises fans with uncredited diner cameo",
+      "summary": "Sharp-eyed moviegoers spotted the filmmaker seated in the background booth.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-director-diner-cameo",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Brief surprise appearance by a famous person in a movie",
+        "medium": "Uncredited bit part that delighted sharp-eyed film fans",
+        "hard": "Fleeting background turn tucked into a diner scene"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BIOPIC",
+      "topic": "entertainment",
+      "familiarity": 0.74,
+      "source_title": "[DEMO] Composer biopic earns standing ovation at premiere",
+      "summary": "Critics highlighted the lead actor's piano performance and subtle restraint.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-composer-biopic-premiere",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Movie that dramatizes the real life story of a famous person",
+        "medium": "Life-story film about a composer greeted with loud applause",
+        "hard": "Portrait feature charting a real virtuoso's career"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ENCORE",
+      "topic": "entertainment",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Rock trio plays acoustic encore after power glitch",
+      "summary": "Fans sang along by phone light while engineers rebooted the stage rig.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-rock-trio-encore",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Extra song performed at the end of a concert for cheering fans",
+        "medium": "Unplugged closing number performed under phone lights",
+        "hard": "Bonus curtain-call turn delivered after an amp failure"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SITCOM",
+      "topic": "entertainment",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Workplace sitcom renewed for surprising ninth season",
+      "summary": "Strong replay views convinced executives to keep the cast together.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-workplace-sitcom-renewed",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Funny TV show centered on recurring characters and situations",
+        "medium": "Office comedy series ordered for a ninth run of episodes",
+        "hard": "Half-hour laugh staple saved by strong streaming replays"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CINEMA",
+      "topic": "entertainment",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Restored downtown cinema reopens with archival prints",
+      "summary": "Velvet seating and 70mm projection highlight the community revival.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-downtown-cinema-reopens",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Movie theater where films are projected onto a big screen",
+        "medium": "Revived downtown picture house screening 70mm prints",
+        "hard": "Velvet-seated palace welcoming celluloid buffs back"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SATIRE",
+      "topic": "entertainment",
+      "familiarity": 0.68,
+      "source_title": "[DEMO] Sharp media satire tops weekend festival awards",
+      "summary": "Jury members praised the screenplay's biting humor and crisp pacing.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-media-satire-festival",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Comedy that uses irony and wit to poke fun at society or politics",
+        "medium": "Wry industry send-up claiming top festival jury honors",
+        "hard": "Barbed script using ridicule to skewer media habits"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LYRICS",
+      "topic": "entertainment",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Handwritten lyrics fetch record sum at music auction",
+      "summary": "The notebook page includes early edits to a classic 1980s ballad.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-handwritten-lyrics-auction",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Words of a song written to be sung to music",
+        "medium": "Drafted ballad words auctioned in an original notebook",
+        "hard": "Crossed-out verses snapped up by collectors for a record"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BALLAD",
+      "topic": "entertainment",
+      "familiarity": 0.75,
+      "source_title": "[DEMO] Stripped-down piano ballad debuts at number one",
+      "summary": "Minimal percussion put full focus on the vocalist's storytelling.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-piano-ballad-debut",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Slow, emotional song that often tells a heartfelt story",
+        "medium": "Sparse keyboard tune soaring straight to the top slot",
+        "hard": "Measured storytelling number driven mainly by voice and keys"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "REMAKE",
+      "topic": "entertainment",
+      "familiarity": 0.79,
+      "source_title": "[DEMO] Classic sci-fi remake wraps principal photography",
+      "summary": "Production updates the 1978 thriller with practical miniature effects.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-scifi-remake-wraps",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "New movie version of an older film",
+        "medium": "Fresh take on a 1978 thriller built with miniatures",
+        "hard": "Second staging of an archival sci-fi tale just wrapped"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SCRIPT",
+      "topic": "entertainment",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Tight thriller script wins screenwriting fellowship",
+      "summary": "Readers admired its taut dialogue and surprising final-act turn.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-thriller-script-wins",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Written text of dialogue and directions used to make a film",
+        "medium": "Taut screenplay honored by an annual writers' fellowship",
+        "hard": "Blueprint of spoken lines lauded for a late twist"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "MATINEE",
+      "topic": "entertainment",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Classic stage matinee adds family ticket bundle",
+      "summary": "Weekend afternoon shows aim to draw first-time theatergoers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-stage-matinee-bundle",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Afternoon movie screening or live theater performance",
+        "medium": "Daytime stage showing pitching new family passes",
+        "hard": "Pre-dusk curtain call priced to lure newcomers"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "AUTEUR",
+      "topic": "entertainment",
+      "familiarity": 0.3,
+      "source_title": "[DEMO] Retrospective honors reclusive European auteur",
+      "summary": "Twelve signature films demonstrate total personal control over tone and framing.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-european-auteur-retrospective",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Film director recognized as the singular artistic author of a movie",
+        "medium": "Visionary filmmaker saluted with a twelve-film showcase",
+        "hard": "Personal-stamp director whose framing marks every frame"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "INGENUE",
+      "topic": "entertainment",
+      "familiarity": 0.25,
+      "source_title": "[DEMO] Newcomer cast as witty ingenue in Broadway revival",
+      "summary": "Audition tapes won over critics seeking fresh stage energy.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-broadway-ingenue-revival",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Young, innocent female character type in classic theater",
+        "medium": "Fresh-faced stage role awarded to a rising newcomer",
+        "hard": "Stock theatrical part blending candor with youth"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LIBRETTO",
+      "topic": "entertainment",
+      "familiarity": 0.26,
+      "source_title": "[DEMO] Playwright pens modern libretto for chamber premiere",
+      "summary": "Shorter scenes keep the narrative moving smoothly between arias.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-modern-libretto-premiere",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Written text or book of words sung in an opera",
+        "medium": "Dramatic text linking arias in a chamber premiere",
+        "hard": "Playwright's scored text guiding sung scenes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PROLOGUE",
+      "topic": "entertainment",
+      "familiarity": 0.48,
+      "source_title": "[DEMO] Fantasy series opens with bold ten-minute prologue",
+      "summary": "The wordless sequence sets up the kingdom's rivalry before title cards.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ent-fantasy-series-prologue",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Introductory section that comes before the main story begins",
+        "medium": "Ten-minute opening segment preceding the main title cards",
+        "hard": "Curtain-raising preamble staging an ancient feud"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TREATY",
+      "topic": "current_affairs",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Coastal nations sign plastic-reduction maritime treaty",
+      "summary": "Twelve capitals endorsed binding targets to curb ocean packaging waste.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-maritime-plastic-treaty",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Formal written agreement signed between independent countries",
+        "medium": "Binding international pact aimed at curbing ocean plastics",
+        "hard": "Multilateral accord ratified across twelve coastal capitals"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TARIFF",
+      "topic": "current_affairs",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] Ministers review steel tariff ahead of trade summit",
+      "summary": "Exporters warned that steeper border duties could ripple through auto prices.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-steel-tariff-summit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Tax charged by a government on imported goods",
+        "medium": "Border duty on imported steel under pre-summit review",
+        "hard": "Customs levy worrying auto suppliers before trade talks"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SENATE",
+      "topic": "current_affairs",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Upper senate clears clean-grid funding bill late Friday",
+      "summary": "Bipartisan amendments secured money for rural transmission upgrades.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-senate-clean-grid-bill",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Upper legislative chamber that debates and votes on laws",
+        "medium": "Lawmaking chamber advancing a rural power-grid package",
+        "hard": "Red-tape-trimming upper house passing Friday's energy vote"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SUMMIT",
+      "topic": "current_affairs",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Leaders set agenda for annual climate finance summit",
+      "summary": "Delegations plan talks on adaptation funds and clean-energy loans.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-climate-finance-summit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "High-level meeting attended by heads of government",
+        "medium": "Top-level diplomatic gathering focused on green financing",
+        "hard": "Heads-of-state conclave mapping adaptation loan pools"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BALLOT",
+      "topic": "current_affairs",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] City redesigns mail-in ballot for clearer voter layout",
+      "summary": "Election clerks tested larger fonts to cut down on accidental mismarks.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-city-ballot-redesign",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Slip or form used to cast a vote in an election",
+        "medium": "Voting form redesigned with larger type to avoid errors",
+        "hard": "Official slip tested by clerks to trim mismarked returns"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CENSUS",
+      "topic": "current_affairs",
+      "familiarity": 0.78,
+      "source_title": "[DEMO] National census shifts digital forms to boost response",
+      "summary": "Analysts expect faster population tabulations across growing metro belts.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-digital-census-forms",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official government count of a country's population",
+        "medium": "Population tally moving online to lift reply rates",
+        "hard": "Demographic survey accelerating urban growth counts"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ASYLUM",
+      "topic": "current_affairs",
+      "familiarity": 0.7,
+      "source_title": "[DEMO] Court clarifies rules for expedited asylum appeals",
+      "summary": "Judges required written notices explaining hearing timelines clearly.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-asylum-appeals-rules",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Legal protection granted to refugees fleeing danger abroad",
+        "medium": "Refugee protection status central to a new appeals ruling",
+        "hard": "Cross-border sanctuary whose hearing notices face scrutiny"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "VOTERS",
+      "topic": "current_affairs",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Early voters set record pace in municipal runoff",
+      "summary": "Extended Saturday hours kept neighborhood polling lines moving steadily.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-early-voters-runoff",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Citizens who cast choices in a political election",
+        "medium": "Electorate members turning out early for the city runoff",
+        "hard": "Ballot-casters lining up on Saturday in record volume"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "QUORUM",
+      "topic": "current_affairs",
+      "familiarity": 0.45,
+      "source_title": "[DEMO] Council adjourns after failing to reach full quorum",
+      "summary": "Delayed regional flights left two seats shy of the required attendance.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-council-misses-quorum",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Minimum number of members needed to hold an official vote",
+        "medium": "Attendance threshold missed after delayed flights stalled travel",
+        "hard": "Minimum headcount required before the gavel can pass bills"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "STIPEND",
+      "topic": "current_affairs",
+      "familiarity": 0.48,
+      "source_title": "[DEMO] State approves training stipend for rural nurses",
+      "summary": "Monthly living payments aim to curb clinic staffing shortages.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-rural-nurses-stipend",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Fixed regular payment given to support training or public work",
+        "medium": "Monthly allowance funding clinicians entering rural care",
+        "hard": "Targeted living grant crafted to ease clinic vacancies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SUBSIDY",
+      "topic": "current_affairs",
+      "familiarity": 0.66,
+      "source_title": "[DEMO] Lawmakers extend solar subsidy for small apartments",
+      "summary": "Building cooperatives can claim rebates on rooftop panel installations.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-solar-subsidy-extension",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Financial support paid by government to lower costs",
+        "medium": "Public rebate helping apartment blocks install rooftop solar",
+        "hard": "Treasury offset trimming installation costs for co-ops"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "EMBARGO",
+      "topic": "current_affairs",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Bloc weighs partial embargo on restricted chip gear",
+      "summary": "Diplomatic panels debated licensing carve-outs for legacy equipment.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-partial-chip-embargo",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Official government ban halting trade with another country",
+        "medium": "Export freeze proposed for sensitive semiconductor tools",
+        "hard": "Trade restriction weighed with legacy-gear exemptions"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CHARTER",
+      "topic": "current_affairs",
+      "familiarity": 0.69,
+      "source_title": "[DEMO] Harbor city updates ethics charter after audit",
+      "summary": "New disclosure schedules cover municipal contractors and advisory boards.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-city-ethics-charter",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Founding written document outlining rights and governance rules",
+        "medium": "Municipal rulebook revised with stricter contractor disclosures",
+        "hard": "Governing compact tightened following a civic audit"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DEBT",
+      "topic": "current_affairs",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Finance chiefs draft framework to restructure national debt",
+      "summary": "Extended maturities give developing borrowers breathing room for clinics.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-national-debt-framework",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Money owed by a person, business, or government to lenders",
+        "medium": "Sovereign obligations slated for longer repayment windows",
+        "hard": "Public ledger balance eased through extended maturities"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DEFICIT",
+      "topic": "current_affairs",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Central report shows narrower annual trade deficit",
+      "summary": "Stronger agricultural exports trimmed the gap with overseas suppliers.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-narrower-trade-deficit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Shortfall occurring when spending or imports exceed income",
+        "medium": "Trade gap narrowed by resilient agricultural exports",
+        "hard": "Ledger shortfall reduced as overseas shipments climbed"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CONSUL",
+      "topic": "current_affairs",
+      "familiarity": 0.42,
+      "source_title": "[DEMO] New port consul expands passport services for travelers",
+      "summary": "Extended morning counters cut emergency renewal wait times in half.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-port-consul-services",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Diplomatic official stationed abroad to assist citizens",
+        "medium": "Foreign-post envoy speeding up emergency passport renewals",
+        "hard": "Overseas representative overseeing citizen aid at the port"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DETENTE",
+      "topic": "current_affairs",
+      "familiarity": 0.28,
+      "source_title": "[DEMO] Observers note cautious detente after hotline restart",
+      "summary": "Direct military-to-military channels reopened after a two-year pause.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-cautious-detente-hotline",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Easing of strained political tensions between rival nations",
+        "medium": "Thaw in frosty ties signaled by a reopened hotline",
+        "hard": "Diplomatic relaxation following two silent years"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CAUCUS",
+      "topic": "current_affairs",
+      "familiarity": 0.46,
+      "source_title": "[DEMO] Regional party caucus drafts winter housing platform",
+      "summary": "Local delegates debated zoning reforms inside crowded school gyms.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-party-caucus-housing",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Closed meeting where political party members pick policies",
+        "medium": "Delegate gathering hammering out local zoning proposals",
+        "hard": "Gymnasium assembly shaping a party's policy slate"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CADRE",
+      "topic": "current_affairs",
+      "familiarity": 0.27,
+      "source_title": "[DEMO] Ministry trains small cadre of disaster-response auditors",
+      "summary": "Specialists will verify emergency supply delivery across flood zones.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/ca-disaster-auditors-cadre",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Compact core group of trained specialists or organizers",
+        "medium": "Tight-knit unit tasked with auditing flood-zone relief",
+        "hard": "Trained nucleus deployed to inspect crisis supply lines"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "SOLAR",
+      "topic": "other",
+      "familiarity": 0.88,
+      "source_title": "[DEMO] Desert solar microgrid cuts village diesel use by 80%",
+      "summary": "Battery banks store midday sunshine to keep clinics powered overnight.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-desert-solar-microgrid",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Clean renewable energy captured directly from sunlight",
+        "medium": "Sunlight-driven power network slashing desert fuel demand",
+        "hard": "Helio-powered grid keeping rural clinics lit after dusk"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ORBIT",
+      "topic": "other",
+      "familiarity": 0.85,
+      "source_title": "[DEMO] Weather satellite enters polar orbit ahead of storm season",
+      "summary": "Controllers confirmed steady telemetry after the final thruster burn.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-weather-satellite-orbit",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Curved path a satellite or planet travels around Earth or a star",
+        "medium": "Polar loop achieved after a final satellite thruster burn",
+        "hard": "Gravitational track entered ahead of peak cyclone tracking"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "COMET",
+      "topic": "other",
+      "familiarity": 0.83,
+      "source_title": "[DEMO] Backyard observers track bright green comet at dawn",
+      "summary": "Icy dust venting near perihelion produced a crisp glowing tail.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-green-comet-dawn",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Icy space object that develops a bright tail near the sun",
+        "medium": "Dawn visitor venting gas into a glowing greenish trail",
+        "hard": "Perihelion wanderer sweeping frost across eastern skies"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "LASER",
+      "topic": "other",
+      "familiarity": 0.86,
+      "source_title": "[DEMO] Optical laser link beams crisp data between moon test rigs",
+      "summary": "Light pulses delivered ten times the bandwidth of legacy radio dishes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-optical-laser-link",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Device that emits a narrow, focused beam of intense light",
+        "medium": "Focused light beam boosting deep-space data throughput",
+        "hard": "Coherent optical channel eclipsing legacy radio links"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ROBOT",
+      "topic": "other",
+      "familiarity": 0.9,
+      "source_title": "[DEMO] Orchard robot picks ripe apples without bruising fruit",
+      "summary": "Soft silicone grippers and vision cameras guide gentle nighttime harvests.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-orchard-robot-harvest",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Programmable machine built to perform physical tasks automatically",
+        "medium": "Soft-gripper harvester gathering fruit overnight without bruises",
+        "hard": "Camera-guided mechanical picker gliding down orchard rows"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CORAL",
+      "topic": "other",
+      "familiarity": 0.8,
+      "source_title": "[DEMO] Marine team transplants heat-hardy coral onto reef",
+      "summary": "Divers anchored nursery fragments to restore shelter for juvenile fish.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-heat-hardy-coral",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Colorful reef-building organism living in warm ocean waters",
+        "medium": "Warmth-tolerant reef stock seeded to shelter young fish",
+        "hard": "Calcareous colony replanted by divers on bleached beds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "PRISM",
+      "topic": "other",
+      "familiarity": 0.72,
+      "source_title": "[DEMO] Museum installs giant glass prism in sunlit atrium",
+      "summary": "Morning rays cast moving spectrum bands across the marble stairwell.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-museum-glass-prism",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Clear glass triangle that splits white light into a rainbow",
+        "medium": "Triangular optic throwing color bands across museum stairs",
+        "hard": "Refractive wedge turning atrium daylight into a spectrum"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "QUARTZ",
+      "topic": "other",
+      "familiarity": 0.64,
+      "source_title": "[DEMO] Geologists find clear quartz veins beneath alpine tunnel",
+      "summary": "Tunnel crews paused boring briefly to catalog the sparkling mineral pocket.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-alpine-quartz-veins",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Hard glassy mineral common in sand, crystals, and watches",
+        "medium": "Crystalline mineral pocket cataloged under an alpine bore",
+        "hard": "Silica-rich formation halting tunnel excavation briefly"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TUNNEL",
+      "topic": "other",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Twin rail tunnel links commuter towns twenty minutes faster",
+      "summary": "Safety engineers completed ventilation tests prior to opening day.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-rail-tunnel-commuters",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Underground passage built for trains, cars, or pedestrians",
+        "medium": "Bored rail corridor trimming twenty minutes off commutes",
+        "hard": "Subterranean tube cleared by ventilation trials"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "FOSSIL",
+      "topic": "other",
+      "familiarity": 0.82,
+      "source_title": "[DEMO] Rare winged fossil uncovered along coastal chalk cliff",
+      "summary": "Paleontologists brushed away fine silt to reveal intact bone contours.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-coastal-winged-fossil",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Preserved ancient remains of a plant or animal turned to rock",
+        "medium": "Winged prehistoric trace brushed free from chalk cliffs",
+        "hard": "Stone-bound relic revealing delicate ancient wings"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "DRONE",
+      "topic": "other",
+      "familiarity": 0.87,
+      "source_title": "[DEMO] Delivery drone drops vaccines to remote mountain clinic",
+      "summary": "Automated parachutes lowered temperature-controlled boxes safely.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-vaccine-delivery-drone",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Small pilotless flying craft controlled remotely or automatically",
+        "medium": "Uncrewed aircraft parachuting chilled medicine uphill",
+        "hard": "Autonomous rotorcraft serving isolated highland clinics"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BATTERY",
+      "topic": "other",
+      "familiarity": 0.84,
+      "source_title": "[DEMO] Sodium battery prototype handles subzero town tests",
+      "summary": "Cold-weather cycling kept 92% capacity across five hundred recharges.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-sodium-battery-test",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Device that stores chemical energy and powers phones or EVs",
+        "medium": "Cold-ready storage cell retaining charge below freezing",
+        "hard": "Sodium-based power pack surviving five hundred icy cycles"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "CIPHER",
+      "topic": "other",
+      "familiarity": 0.45,
+      "source_title": "[DEMO] Archivists crack wartime cipher hidden in postcard",
+      "summary": "Letter-shift patterns matched a merchant ledger from 1942.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-wartime-cipher-cracked",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Secret code system used to scramble a private message",
+        "medium": "Encoded postcard solved beside a 1942 ledger",
+        "hard": "Masked script cracked through shifted-letter clues"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "NEBULA",
+      "topic": "other",
+      "familiarity": 0.56,
+      "source_title": "[DEMO] Infrared telescope maps dusty star-forming nebula",
+      "summary": "Deep exposures reveal bright knots where newborn planets may coalesce.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-star-forming-nebula",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Giant glowing cloud of gas and dust in outer space",
+        "medium": "Dusty cosmic nursery mapped in sharp infrared detail",
+        "hard": "Interstellar veil cradling knots of fledgling worlds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "TUNDRA",
+      "topic": "other",
+      "familiarity": 0.62,
+      "source_title": "[DEMO] Biologists monitor shrub growth across northern tundra",
+      "summary": "Sensors track seasonal soil thaw across twenty-five field stations.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-northern-tundra-shrubs",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Cold, treeless Arctic plain with permanently frozen soil",
+        "medium": "Frozen northern flats where creeping shrubs gain ground",
+        "hard": "Treeless permafrost belt wired with thaw sensors"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "MYCELIUM",
+      "topic": "other",
+      "familiarity": 0.3,
+      "source_title": "[DEMO] Packaging firm scales compostable mycelium foam",
+      "summary": "Fungal root networks bind agricultural husks into protective corners.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-mycelium-packaging-foam",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Thread-like root network formed underground by mushrooms and fungi",
+        "medium": "Fungal web molded with farm husks into green shipping foam",
+        "hard": "Subterranean filament mat replacing molded plastic corners"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "BASALT",
+      "topic": "other",
+      "familiarity": 0.34,
+      "source_title": "[DEMO] Volcanic basalt columns draw geologists to coastal quarry",
+      "summary": "Hexagonal cooling fractures reveal ancient lava flow depth.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-volcanic-basalt-columns",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Dark, fine-grained volcanic rock formed from cooled lava",
+        "medium": "Columnar volcanic stone displaying hexagonal fractures",
+        "hard": "Mafic rock pillar marking an ancient cooled flow"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ESTUARY",
+      "topic": "other",
+      "familiarity": 0.42,
+      "source_title": "[DEMO] Migratory birds return early to restored tidal estuary",
+      "summary": "Breached dikes allowed brackish grasses to shelter nesting pairs.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-tidal-estuary-birds",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Wide river mouth where fresh river water meets salty ocean tides",
+        "medium": "Brackish tidal mouth welcoming returning migratory flocks",
+        "hard": "Tide-washed river outlet reborn behind breached dikes"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "ALBEDO",
+      "topic": "other",
+      "familiarity": 0.24,
+      "source_title": "[DEMO] Cool-roof paint raises urban albedo in pilot district",
+      "summary": "Reflective white coatings lowered peak rooftop temperatures sharply.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-urban-albedo-paint",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Scientific measure of how much sunlight a surface reflects back",
+        "medium": "Reflectivity metric boosted by bright city rooftop coatings",
+        "hard": "Bounce-back ratio raised across whitewashed pilot blocks"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    },
+    {
+      "answer": "APIARY",
+      "topic": "other",
+      "familiarity": 0.32,
+      "source_title": "[DEMO] Rooftop apiary thrives beside botanical conservatory",
+      "summary": "Pollinators harvested clover nectar across twelve wooden hive boxes.",
+      "url": "https://demo.dubdub-news.example/2026-12-19/other-rooftop-apiary-hives",
+      "published_date": "2026-12-19",
+      "clues_by_tier": {
+        "easy": "Place or yard where rows of beehives are kept",
+        "medium": "Rooftop hive collection thriving next to city glasshouses",
+        "hard": "Wooden colony yard buzzing over nearby clover beds"
+      },
+      "is_demo": true,
+      "data_source": "offline_demo_fixture"
+    }
+  ],
+  "warnings": []
+}

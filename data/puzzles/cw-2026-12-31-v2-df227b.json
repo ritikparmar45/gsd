@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "cw-2026-12-31-v2-df227b",
+  "news_date": "2026-12-31",
+  "grid": [
+    "###VOTERS",
+    "##T#####E",
+    "#QUORUM#N",
+    "C#N#####A",
+    "A#DEFICIT",
+    "U#R#####E",
+    "CHARTER##",
+    "U########",
+    "SATIRE###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "VOTERS",
+      "clue": "Electorate members turning out early for the city runoff",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Early voters set record pace in municipal runoff",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-early-voters-runoff",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SENATE",
+      "clue": "Lawmaking chamber advancing a rural power-grid package",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Upper senate clears clean-grid funding bill late Friday",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-senate-clean-grid-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "TUNDRA",
+      "clue": "Frozen northern flats where creeping shrubs gain ground",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Biologists monitor shrub growth across northern tundra",
+        "url": "https://demo.dubdub-news.example/2026-12-31/other-northern-tundra-shrubs",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "QUORUM",
+      "clue": "Attendance threshold missed after delayed flights stalled travel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Council adjourns after failing to reach full quorum",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-council-misses-quorum",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CAUCUS",
+      "clue": "Delegate gathering hammering out local zoning proposals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Regional party caucus drafts winter housing platform",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-party-caucus-housing",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "DEFICIT",
+      "clue": "Trade gap narrowed by resilient agricultural exports",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Central report shows narrower annual trade deficit",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-narrower-trade-deficit",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHARTER",
+      "clue": "Municipal rulebook revised with stricter contractor disclosures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Harbor city updates ethics charter after audit",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ca-city-ethics-charter",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SATIRE",
+      "clue": "Wry industry send-up claiming top festival jury honors",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Sharp media satire tops weekend festival awards",
+        "url": "https://demo.dubdub-news.example/2026-12-31/ent-media-satire-festival",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "1A",
+          "guess": "VOTERS"
+        },
+        {
+          "word": "7A",
+          "guess": "CHARTER"
+        },
+        {
+          "word": "6A",
+          "guess": "COUNTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "GLOBAL"
+        },
+        {
+          "word": "4A",
+          "guess": "REFORM"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SATIRE"
+        },
+        {
+          "word": "1A",
+          "guess": "VOTERS"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKET"
+        },
+        {
+          "word": "3D",
+          "guess": "TUNDRA"
+        },
+        {
+          "word": "6A",
+          "guess": "DEFAULT"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "5D",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "4A",
+          "guess": "PUBLIC"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "1A",
+          "guess": "VOTERS"
+        },
+        {
+          "word": "6A",
+          "guess": "DEFICIT"
+        },
+        {
+          "word": "4A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "7A",
+          "guess": "CHARTER"
+        },
+        {
+          "word": "5D",
+          "guess": "CAUCUS"
+        },
+        {
+          "word": "3D",
+          "guess": "TUNDRA"
+        },
+        {
+          "word": "8A",
+          "guess": "SERIES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

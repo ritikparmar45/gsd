@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cw-2026-12-30-v3-0fd958",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#CENSUS##",
+    "######E#A",
+    "#F####R#S",
+    "#O##B#V#Y",
+    "#STRIKE#L",
+    "#S##O###U",
+    "#I##PRISM",
+    "#L##I####",
+    "##ENCORE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CENSUS",
+      "clue": "Official government count of a country's population",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] National census shifts digital forms to boost response",
+        "url": "https://demo.dubdub-news.example/2026-12-30/ca-digital-census-forms",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SERVE",
+      "clue": "Opening shot that starts every point in tennis",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Teenage finalist lands 22 aces with booming serve",
+        "url": "https://demo.dubdub-news.example/2026-12-30/sports-teen-finalist-serve",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ASYLUM",
+      "clue": "Legal protection granted to refugees fleeing danger abroad",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Court clarifies rules for expedited asylum appeals",
+        "url": "https://demo.dubdub-news.example/2026-12-30/ca-asylum-appeals-rules",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "FOSSIL",
+      "clue": "Preserved ancient remains of a plant or animal turned to rock",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Rare winged fossil uncovered along coastal chalk cliff",
+        "url": "https://demo.dubdub-news.example/2026-12-30/other-coastal-winged-fossil",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "BIOPIC",
+      "clue": "Movie that dramatizes the real life story of a famous person",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Composer biopic earns standing ovation at premiere",
+        "url": "https://demo.dubdub-news.example/2026-12-30/ent-composer-biopic-premiere",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "STRIKE",
+      "clue": "Powerful kick at goal in soccer or bowling all ten pins down",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Late corner strike lifts visitors into quarterfinals",
+        "url": "https://demo.dubdub-news.example/2026-12-30/sports-late-corner-strike",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "PRISM",
+      "clue": "Clear glass triangle that splits white light into a rainbow",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Museum installs giant glass prism in sunlit atrium",
+        "url": "https://demo.dubdub-news.example/2026-12-30/other-museum-glass-prism",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ENCORE",
+      "clue": "Extra song performed at the end of a concert for cheering fans",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Rock trio plays acoustic encore after power glitch",
+        "url": "https://demo.dubdub-news.example/2026-12-30/ent-rock-trio-encore",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SERVE"
+        },
+        {
+          "word": "6A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "3D",
+          "guess": "ASYLUM"
+        },
+        {
+          "word": "1A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "7A",
+          "guess": "CLOUD"
+        },
+        {
+          "word": "8A",
+          "guess": "ENCORE"
+        },
+        {
+          "word": "5D",
+          "guess": "SEQUEL"
+        },
+        {
+          "word": "4D",
+          "guess": "FOSSIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BIOPIC"
+        },
+        {
+          "word": "8A",
+          "guess": "ENCORE"
+        },
+        {
+          "word": "7A",
+          "guess": "PRISM"
+        },
+        {
+          "word": "3D",
+          "guess": "REFORM"
+        },
+        {
+          "word": "4D",
+          "guess": "SIGNAL"
+        },
+        {
+          "word": "6A",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "2D",
+          "guess": "SERVE"
+        },
+        {
+          "word": "1A",
+          "guess": "REFORM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "3D",
+          "guess": "ASYLUM"
+        },
+        {
+          "word": "7A",
+          "guess": "PRISM"
+        },
+        {
+          "word": "4D",
+          "guess": "FOSSIL"
+        },
+        {
+          "word": "2D",
+          "guess": "SERVE"
+        },
+        {
+          "word": "6A",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "5D",
+          "guess": "BIOPIC"
+        },
+        {
+          "word": "8A",
+          "guess": "ENCORE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

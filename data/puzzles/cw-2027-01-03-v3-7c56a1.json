@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cw-2027-01-03-v3-7c56a1",
+  "news_date": "2027-01-03",
+  "grid": [
+    "N#ENCORE#",
+    "E###H####",
+    "BALLAD##T",
+    "U###R#I#R",
+    "L#MATINEE",
+    "A###E#N#A",
+    "####R#I#T",
+    "######N#Y",
+    "#EMBARGO#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "NEBULA",
+      "clue": "Dusty cosmic nursery mapped in sharp infrared detail",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Infrared telescope maps dusty star-forming nebula",
+        "url": "https://demo.dubdub-news.example/2027-01-03/other-star-forming-nebula",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "ENCORE",
+      "clue": "Unplugged closing number performed under phone lights",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Rock trio plays acoustic encore after power glitch",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ent-rock-trio-encore",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHARTER",
+      "clue": "Municipal rulebook revised with stricter contractor disclosures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Harbor city updates ethics charter after audit",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ca-city-ethics-charter",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BALLAD",
+      "clue": "Sparse keyboard tune soaring straight to the top slot",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Stripped-down piano ballad debuts at number one",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ent-piano-ballad-debut",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TREATY",
+      "clue": "Binding international pact aimed at curbing ocean plastics",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Coastal nations sign plastic-reduction maritime treaty",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ca-maritime-plastic-treaty",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "INNING",
+      "clue": "Final frame closed out with three straight strikeouts",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Pitcher retires the side in a spotless ninth inning",
+        "url": "https://demo.dubdub-news.example/2027-01-03/sports-spotless-ninth-inning",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "MATINEE",
+      "clue": "Daytime stage showing pitching new family passes",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Classic stage matinee adds family ticket bundle",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ent-stage-matinee-bundle",
+        "published_date": "2027-01-03"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "EMBARGO",
+      "clue": "Export freeze proposed for sensitive semiconductor tools",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Bloc weighs partial embargo on restricted chip gear",
+        "url": "https://demo.dubdub-news.example/2027-01-03/ca-partial-chip-embargo",
+        "published_date": "2027-01-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "INNING"
+        },
+        {
+          "word": "5D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "7A",
+          "guess": "MATINEE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHARTER"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLAD"
+        },
+        {
+          "word": "2A",
+          "guess": "ENCORE"
+        },
+        {
+          "word": "8A",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "1D",
+          "guess": "NEBULA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SEQUEL"
+        },
+        {
+          "word": "2A",
+          "guess": "ENCORE"
+        },
+        {
+          "word": "7A",
+          "guess": "MATINEE"
+        },
+        {
+          "word": "3D",
+          "guess": "COUNTRY"
+        },
+        {
+          "word": "5D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "6D",
+          "guess": "INNING"
+        },
+        {
+          "word": "8A",
+          "guess": "FOREIGN"
+        },
+        {
+          "word": "1D",
+          "guess": "NEBULA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TREATY"
+        },
+        {
+          "word": "3D",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "8A",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "6D",
+          "guess": "GOALIE"
+        },
+        {
+          "word": "1D",
+          "guess": "SENSOR"
+        },
+        {
+          "word": "4A",
+          "guess": "SERIES"
+        },
+        {
+          "word": "2A",
+          "guess": "ENCORE"
+        },
+        {
+          "word": "7A",
+          "guess": "FEATURE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

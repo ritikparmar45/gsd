@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cw-2026-12-29-v4-c3380b",
+  "news_date": "2026-12-29",
+  "grid": [
+    "LASER####",
+    "Y########",
+    "R#SCRIPT#",
+    "I#P#E##U#",
+    "CORAL##N#",
+    "S#I#ARENA",
+    "##N#Y##E#",
+    "##T####L#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "LASER",
+      "clue": "Device that emits a narrow, focused beam of intense light",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Optical laser link beams crisp data between moon test rigs",
+        "url": "https://demo.dubdub-news.example/2026-12-29/other-optical-laser-link",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "LYRICS",
+      "clue": "Words of a song written to be sung to music",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Handwritten lyrics fetch record sum at music auction",
+        "url": "https://demo.dubdub-news.example/2026-12-29/ent-handwritten-lyrics-auction",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SCRIPT",
+      "clue": "Written text of dialogue and directions used to make a film",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Tight thriller script wins screenwriting fellowship",
+        "url": "https://demo.dubdub-news.example/2026-12-29/ent-thriller-script-wins",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SPRINT",
+      "clue": "Short, full-speed dash to the finish line",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Hilltop cycling stage ends in chaotic bunch sprint",
+        "url": "https://demo.dubdub-news.example/2026-12-29/sports-cycling-bunch-sprint",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "RELAY",
+      "clue": "Team running race where athletes pass a baton to teammates",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] National sprint squad breaks track relay mark",
+        "url": "https://demo.dubdub-news.example/2026-12-29/sports-sprint-squad-relay",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "TUNNEL",
+      "clue": "Underground passage built for trains, cars, or pedestrians",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Twin rail tunnel links commuter towns twenty minutes faster",
+        "url": "https://demo.dubdub-news.example/2026-12-29/other-rail-tunnel-commuters",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CORAL",
+      "clue": "Colorful reef-building organism living in warm ocean waters",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Marine team transplants heat-hardy coral onto reef",
+        "url": "https://demo.dubdub-news.example/2026-12-29/other-heat-hardy-coral",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "ARENA",
+      "clue": "Large indoor stadium where basketball games and concerts are held",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Indoor arena opens ahead of winter basketball finals",
+        "url": "https://demo.dubdub-news.example/2026-12-29/sports-indoor-arena-opens",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SPRINT"
+        },
+        {
+          "word": "6A",
+          "guess": "ARENA"
+        },
+        {
+          "word": "3D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "2A",
+          "guess": "SCRIPT"
+        },
+        {
+          "word": "5A",
+          "guess": "CORAL"
+        },
+        {
+          "word": "1D",
+          "guess": "LYRICS"
+        },
+        {
+          "word": "4D",
+          "guess": "TUNNEL"
+        },
+        {
+          "word": "1A",
+          "guess": "LASER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SCRIPT"
+        },
+        {
+          "word": "1D",
+          "guess": "LYRICS"
+        },
+        {
+          "word": "1A",
+          "guess": "LASER"
+        },
+        {
+          "word": "4D",
+          "guess": "TUNNEL"
+        },
+        {
+          "word": "5A",
+          "guess": "CORAL"
+        },
+        {
+          "word": "3D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "6A",
+          "guess": "ARENA"
+        },
+        {
+          "word": "2D",
+          "guess": "SPRINT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LASER"
+        },
+        {
+          "word": "4D",
+          "guess": "TUNNEL"
+        },
+        {
+          "word": "5A",
+          "guess": "CORAL"
+        },
+        {
+          "word": "2D",
+          "guess": "SPRINT"
+        },
+        {
+          "word": "1D",
+          "guess": "LYRICS"
+        },
+        {
+          "word": "3D",
+          "guess": "RELAY"
+        },
+        {
+          "word": "2A",
+          "guess": "SCRIPT"
+        },
+        {
+          "word": "6A",
+          "guess": "ARENA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

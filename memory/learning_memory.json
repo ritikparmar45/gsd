@@ -1,0 +1,2937 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2027-01-01T16:04:06+00:00",
+  "updated_at": "2027-01-01T16:37:03+00:00",
+  "puzzles_played": 6,
+  "learning_rounds": 6,
+  "current_strategy": {
+    "version": 7,
+    "label": "adaptive_v7",
+    "topic_weights": {
+      "sports": 0.2789,
+      "entertainment": 0.2697,
+      "current_affairs": 0.258,
+      "other": 0.1934
+    },
+    "global_difficulty": 0.3612,
+    "clue_complexity": 0.3298,
+    "word_familiarity_target": 0.7242,
+    "max_word_length": 9,
+    "target_accuracy_low": 0.65,
+    "target_accuracy_high": 0.85,
+    "learning_rate": 0.35,
+    "flagged_clue_penalties": {
+      "AUTEUR": 0.65,
+      "BASALT": 0.45,
+      "EMBARGO": 0.45,
+      "ESTUARY": 0.45,
+      "REGATTA": 0.65,
+      "SEEDED": 0.45,
+      "CAUCUS": 0.45,
+      "DEFICIT": 0.45,
+      "QUORUM": 0.65,
+      "SENATE": 0.45,
+      "CENSUS": 0.45,
+      "PRISM": 0.45,
+      "SATIRE": 0.65,
+      "STRIKE": 0.45
+    },
+    "clue_tier_overrides": {
+      "AUTEUR": "medium",
+      "BASALT": "medium",
+      "EMBARGO": "medium",
+      "ESTUARY": "medium",
+      "REGATTA": "medium",
+      "SEEDED": "medium",
+      "CAUCUS": "easy",
+      "DEFICIT": "easy",
+      "QUORUM": "easy",
+      "SENATE": "easy",
+      "ENCORE": "medium",
+      "SERVE": "medium",
+      "ARENA": "medium",
+      "CORAL": "medium",
+      "LYRICS": "medium",
+      "RELAY": "medium",
+      "SCRIPT": "medium",
+      "SPRINT": "medium",
+      "TUNNEL": "medium",
+      "BATTERY": "medium",
+      "CHORUS": "medium",
+      "DERBY": "medium",
+      "NOVEL": "medium",
+      "OPERA": "medium",
+      "PENALTY": "medium",
+      "ROWING": "medium",
+      "CENSUS": "easy",
+      "PRISM": "easy",
+      "SATIRE": "easy",
+      "STRIKE": "easy"
+    },
+    "persona_profiles": {
+      "sports_fan": {
+        "attempts": 44,
+        "correct": 31,
+        "accuracy": 0.7045,
+        "accuracy_ema": 0.8164,
+        "words_solved_avg": 6.504,
+        "give_ups": 2,
+        "runs": 6,
+        "target_difficulty": 0.4136,
+        "preferred_clue_complexity": 0.4296,
+        "topic_stats": {
+          "sports": {
+            "attempts": 13,
+            "correct": 11,
+            "accuracy": 0.8462
+          },
+          "entertainment": {
+            "attempts": 11,
+            "correct": 8,
+            "accuracy": 0.7273
+          },
+          "current_affairs": {
+            "attempts": 12,
+            "correct": 7,
+            "accuracy": 0.5833
+          },
+          "other": {
+            "attempts": 8,
+            "correct": 5,
+            "accuracy": 0.625
+          }
+        }
+      },
+      "entertainment_fan": {
+        "attempts": 48,
+        "correct": 31,
+        "accuracy": 0.6458,
+        "accuracy_ema": 0.747,
+        "words_solved_avg": 5.976,
+        "give_ups": 1,
+        "runs": 6,
+        "target_difficulty": 0.4498,
+        "preferred_clue_complexity": 0.4571,
+        "topic_stats": {
+          "sports": {
+            "attempts": 13,
+            "correct": 9,
+            "accuracy": 0.6923
+          },
+          "entertainment": {
+            "attempts": 12,
+            "correct": 11,
+            "accuracy": 0.9167
+          },
+          "current_affairs": {
+            "attempts": 12,
+            "correct": 4,
+            "accuracy": 0.3333
+          },
+          "other": {
+            "attempts": 11,
+            "correct": 7,
+            "accuracy": 0.6364
+          }
+        }
+      },
+      "current_affairs_fan": {
+        "attempts": 48,
+        "correct": 33,
+        "accuracy": 0.6875,
+        "accuracy_ema": 0.6036,
+        "words_solved_avg": 4.828,
+        "give_ups": 0,
+        "runs": 6,
+        "target_difficulty": 0.5881,
+        "preferred_clue_complexity": 0.6085,
+        "topic_stats": {
+          "sports": {
+            "attempts": 13,
+            "correct": 9,
+            "accuracy": 0.6923
+          },
+          "entertainment": {
+            "attempts": 12,
+            "correct": 8,
+            "accuracy": 0.6667
+          },
+          "current_affairs": {
+            "attempts": 12,
+            "correct": 8,
+            "accuracy": 0.6667
+          },
+          "other": {
+            "attempts": 11,
+            "correct": 8,
+            "accuracy": 0.7273
+          }
+        }
+      }
+    }
+  },
+  "strategy_history": [
+    {
+      "version": 1,
+      "label": "baseline_uncalibrated",
+      "topic_weights": {
+        "sports": 0.22,
+        "entertainment": 0.22,
+        "current_affairs": 0.3,
+        "other": 0.26
+      },
+      "global_difficulty": 0.68,
+      "clue_complexity": 0.72,
+      "word_familiarity_target": 0.38,
+      "max_word_length": 9,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {},
+      "clue_tier_overrides": {},
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "accuracy_ema": null,
+          "words_solved_avg": null,
+          "give_ups": 0,
+          "runs": 0,
+          "target_difficulty": 0.68,
+          "preferred_clue_complexity": 0.72,
+          "topic_stats": {
+            "sports": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "entertainment": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "current_affairs": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "other": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "accuracy_ema": null,
+          "words_solved_avg": null,
+          "give_ups": 0,
+          "runs": 0,
+          "target_difficulty": 0.68,
+          "preferred_clue_complexity": 0.72,
+          "topic_stats": {
+            "sports": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "entertainment": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "current_affairs": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "other": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "accuracy_ema": null,
+          "words_solved_avg": null,
+          "give_ups": 0,
+          "runs": 0,
+          "target_difficulty": 0.68,
+          "preferred_clue_complexity": 0.72,
+          "topic_stats": {
+            "sports": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "entertainment": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "current_affairs": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            },
+            "other": {
+              "attempts": 0,
+              "correct": 0,
+              "accuracy": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 2,
+      "label": "adaptive_v2",
+      "topic_weights": {
+        "sports": 0.2534,
+        "entertainment": 0.2053,
+        "current_affairs": 0.3204,
+        "other": 0.2209
+      },
+      "global_difficulty": 0.4918,
+      "clue_complexity": 0.4903,
+      "word_familiarity_target": 0.5773,
+      "max_word_length": 8,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 6,
+          "correct": 2,
+          "accuracy": 0.3333,
+          "accuracy_ema": 0.3333,
+          "words_solved_avg": 2.0,
+          "give_ups": 1,
+          "runs": 1,
+          "target_difficulty": 0.5009,
+          "preferred_clue_complexity": 0.519,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 1,
+              "accuracy": 0.5
+            },
+            "entertainment": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "current_affairs": {
+              "attempts": 2,
+              "correct": 1,
+              "accuracy": 0.5
+            },
+            "other": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "accuracy_ema": 0.25,
+          "words_solved_avg": 2.0,
+          "give_ups": 0,
+          "runs": 1,
+          "target_difficulty": 0.5575,
+          "preferred_clue_complexity": 0.5713,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "entertainment": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "current_affairs": {
+              "attempts": 2,
+              "correct": 2,
+              "accuracy": 1.0
+            },
+            "other": {
+              "attempts": 3,
+              "correct": 0,
+              "accuracy": 0.0
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 8,
+          "correct": 1,
+          "accuracy": 0.125,
+          "accuracy_ema": 0.125,
+          "words_solved_avg": 1.0,
+          "give_ups": 0,
+          "runs": 1,
+          "target_difficulty": 0.5269,
+          "preferred_clue_complexity": 0.5341,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "entertainment": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "current_affairs": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "other": {
+              "attempts": 3,
+              "correct": 1,
+              "accuracy": 0.3333
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 3,
+      "label": "adaptive_v3",
+      "topic_weights": {
+        "sports": 0.2723,
+        "entertainment": 0.2429,
+        "current_affairs": 0.2475,
+        "other": 0.2373
+      },
+      "global_difficulty": 0.3521,
+      "clue_complexity": 0.3233,
+      "word_familiarity_target": 0.7214,
+      "max_word_length": 8,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45,
+        "CAUCUS": 0.45,
+        "DEFICIT": 0.45,
+        "QUORUM": 0.65,
+        "SENATE": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium",
+        "CAUCUS": "easy",
+        "DEFICIT": "easy",
+        "QUORUM": "easy",
+        "SENATE": "easy"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 12,
+          "correct": 4,
+          "accuracy": 0.3333,
+          "accuracy_ema": 0.3333,
+          "words_solved_avg": 2.0,
+          "give_ups": 2,
+          "runs": 2,
+          "target_difficulty": 0.3218,
+          "preferred_clue_complexity": 0.318,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 1,
+              "accuracy": 0.5
+            },
+            "entertainment": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "current_affairs": {
+              "attempts": 8,
+              "correct": 3,
+              "accuracy": 0.375
+            },
+            "other": {
+              "attempts": 1,
+              "correct": 0,
+              "accuracy": 0.0
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 16,
+          "correct": 5,
+          "accuracy": 0.3125,
+          "accuracy_ema": 0.3188,
+          "words_solved_avg": 2.55,
+          "give_ups": 1,
+          "runs": 2,
+          "target_difficulty": 0.3886,
+          "preferred_clue_complexity": 0.3827,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "entertainment": {
+              "attempts": 2,
+              "correct": 1,
+              "accuracy": 0.5
+            },
+            "current_affairs": {
+              "attempts": 8,
+              "correct": 3,
+              "accuracy": 0.375
+            },
+            "other": {
+              "attempts": 4,
+              "correct": 1,
+              "accuracy": 0.25
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 16,
+          "correct": 7,
+          "accuracy": 0.4375,
+          "accuracy_ema": 0.4688,
+          "words_solved_avg": 3.75,
+          "give_ups": 0,
+          "runs": 2,
+          "target_difficulty": 0.5269,
+          "preferred_clue_complexity": 0.5341,
+          "topic_stats": {
+            "sports": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "entertainment": {
+              "attempts": 2,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "current_affairs": {
+              "attempts": 8,
+              "correct": 5,
+              "accuracy": 0.625
+            },
+            "other": {
+              "attempts": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 4,
+      "label": "adaptive_v4",
+      "topic_weights": {
+        "sports": 0.2696,
+        "entertainment": 0.2479,
+        "current_affairs": 0.2513,
+        "other": 0.2312
+      },
+      "global_difficulty": 0.3521,
+      "clue_complexity": 0.3233,
+      "word_familiarity_target": 0.7214,
+      "max_word_length": 8,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45,
+        "CAUCUS": 0.45,
+        "DEFICIT": 0.45,
+        "QUORUM": 0.65,
+        "SENATE": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium",
+        "CAUCUS": "easy",
+        "DEFICIT": "easy",
+        "QUORUM": "easy",
+        "SENATE": "easy",
+        "ENCORE": "medium",
+        "SERVE": "medium"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 20,
+          "correct": 9,
+          "accuracy": 0.45,
+          "accuracy_ema": 0.4937,
+          "words_solved_avg": 3.65,
+          "give_ups": 2,
+          "runs": 3,
+          "target_difficulty": 0.2912,
+          "preferred_clue_complexity": 0.2808,
+          "topic_stats": {
+            "sports": {
+              "attempts": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "entertainment": {
+              "attempts": 3,
+              "correct": 1,
+              "accuracy": 0.3333
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 5,
+              "accuracy": 0.5
+            },
+            "other": {
+              "attempts": 3,
+              "correct": 1,
+              "accuracy": 0.3333
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 24,
+          "correct": 10,
+          "accuracy": 0.4167,
+          "accuracy_ema": 0.4872,
+          "words_solved_avg": 3.897,
+          "give_ups": 1,
+          "runs": 3,
+          "target_difficulty": 0.358,
+          "preferred_clue_complexity": 0.3455,
+          "topic_stats": {
+            "sports": {
+              "attempts": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "entertainment": {
+              "attempts": 4,
+              "correct": 3,
+              "accuracy": 0.75
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 3,
+              "accuracy": 0.3
+            },
+            "other": {
+              "attempts": 6,
+              "correct": 2,
+              "accuracy": 0.3333
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 24,
+          "correct": 15,
+          "accuracy": 0.625,
+          "accuracy_ema": 0.761,
+          "words_solved_avg": 6.088,
+          "give_ups": 0,
+          "runs": 3,
+          "target_difficulty": 0.5882,
+          "preferred_clue_complexity": 0.6085,
+          "topic_stats": {
+            "sports": {
+              "attempts": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "entertainment": {
+              "attempts": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 7,
+              "accuracy": 0.7
+            },
+            "other": {
+              "attempts": 6,
+              "correct": 4,
+              "accuracy": 0.6667
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 5,
+      "label": "adaptive_v5",
+      "topic_weights": {
+        "sports": 0.2705,
+        "entertainment": 0.2543,
+        "current_affairs": 0.2475,
+        "other": 0.2277
+      },
+      "global_difficulty": 0.3862,
+      "clue_complexity": 0.3627,
+      "word_familiarity_target": 0.6925,
+      "max_word_length": 9,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45,
+        "CAUCUS": 0.45,
+        "DEFICIT": 0.45,
+        "QUORUM": 0.65,
+        "SENATE": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium",
+        "CAUCUS": "easy",
+        "DEFICIT": "easy",
+        "QUORUM": "easy",
+        "SENATE": "easy",
+        "ENCORE": "medium",
+        "SERVE": "medium",
+        "ARENA": "medium",
+        "CORAL": "medium",
+        "LYRICS": "medium",
+        "RELAY": "medium",
+        "SCRIPT": "medium",
+        "SPRINT": "medium",
+        "TUNNEL": "medium"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 28,
+          "correct": 17,
+          "accuracy": 0.6071,
+          "accuracy_ema": 0.7722,
+          "words_solved_avg": 6.043,
+          "give_ups": 2,
+          "runs": 4,
+          "target_difficulty": 0.3524,
+          "preferred_clue_complexity": 0.3552,
+          "topic_stats": {
+            "sports": {
+              "attempts": 7,
+              "correct": 5,
+              "accuracy": 0.7143
+            },
+            "entertainment": {
+              "attempts": 5,
+              "correct": 3,
+              "accuracy": 0.6
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 5,
+              "accuracy": 0.5
+            },
+            "other": {
+              "attempts": 6,
+              "correct": 4,
+              "accuracy": 0.6667
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 32,
+          "correct": 18,
+          "accuracy": 0.5625,
+          "accuracy_ema": 0.7692,
+          "words_solved_avg": 6.154,
+          "give_ups": 1,
+          "runs": 4,
+          "target_difficulty": 0.4192,
+          "preferred_clue_complexity": 0.4199,
+          "topic_stats": {
+            "sports": {
+              "attempts": 7,
+              "correct": 5,
+              "accuracy": 0.7143
+            },
+            "entertainment": {
+              "attempts": 6,
+              "correct": 5,
+              "accuracy": 0.8333
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 3,
+              "accuracy": 0.3
+            },
+            "other": {
+              "attempts": 9,
+              "correct": 5,
+              "accuracy": 0.5556
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 32,
+          "correct": 23,
+          "accuracy": 0.7188,
+          "accuracy_ema": 0.8925,
+          "words_solved_avg": 7.14,
+          "give_ups": 0,
+          "runs": 4,
+          "target_difficulty": 0.6494,
+          "preferred_clue_complexity": 0.6829,
+          "topic_stats": {
+            "sports": {
+              "attempts": 7,
+              "correct": 5,
+              "accuracy": 0.7143
+            },
+            "entertainment": {
+              "attempts": 6,
+              "correct": 4,
+              "accuracy": 0.6667
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 7,
+              "accuracy": 0.7
+            },
+            "other": {
+              "attempts": 9,
+              "correct": 7,
+              "accuracy": 0.7778
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 6,
+      "label": "adaptive_v6",
+      "topic_weights": {
+        "sports": 0.2716,
+        "entertainment": 0.2595,
+        "current_affairs": 0.2442,
+        "other": 0.2247
+      },
+      "global_difficulty": 0.4108,
+      "clue_complexity": 0.3911,
+      "word_familiarity_target": 0.6717,
+      "max_word_length": 9,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45,
+        "CAUCUS": 0.45,
+        "DEFICIT": 0.45,
+        "QUORUM": 0.65,
+        "SENATE": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium",
+        "CAUCUS": "easy",
+        "DEFICIT": "easy",
+        "QUORUM": "easy",
+        "SENATE": "easy",
+        "ENCORE": "medium",
+        "SERVE": "medium",
+        "ARENA": "medium",
+        "CORAL": "medium",
+        "LYRICS": "medium",
+        "RELAY": "medium",
+        "SCRIPT": "medium",
+        "SPRINT": "medium",
+        "TUNNEL": "medium",
+        "BATTERY": "medium",
+        "CHORUS": "medium",
+        "DERBY": "medium",
+        "NOVEL": "medium",
+        "OPERA": "medium",
+        "PENALTY": "medium",
+        "ROWING": "medium"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 36,
+          "correct": 25,
+          "accuracy": 0.6944,
+          "accuracy_ema": 0.8975,
+          "words_solved_avg": 7.119,
+          "give_ups": 2,
+          "runs": 5,
+          "target_difficulty": 0.4136,
+          "preferred_clue_complexity": 0.4296,
+          "topic_stats": {
+            "sports": {
+              "attempts": 10,
+              "correct": 8,
+              "accuracy": 0.8
+            },
+            "entertainment": {
+              "attempts": 9,
+              "correct": 7,
+              "accuracy": 0.7778
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 5,
+              "accuracy": 0.5
+            },
+            "other": {
+              "attempts": 7,
+              "correct": 5,
+              "accuracy": 0.7143
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 40,
+          "correct": 26,
+          "accuracy": 0.65,
+          "accuracy_ema": 0.8961,
+          "words_solved_avg": 7.169,
+          "give_ups": 1,
+          "runs": 5,
+          "target_difficulty": 0.4804,
+          "preferred_clue_complexity": 0.4943,
+          "topic_stats": {
+            "sports": {
+              "attempts": 10,
+              "correct": 8,
+              "accuracy": 0.8
+            },
+            "entertainment": {
+              "attempts": 10,
+              "correct": 9,
+              "accuracy": 0.9
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 3,
+              "accuracy": 0.3
+            },
+            "other": {
+              "attempts": 10,
+              "correct": 6,
+              "accuracy": 0.6
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 40,
+          "correct": 30,
+          "accuracy": 0.75,
+          "accuracy_ema": 0.8829,
+          "words_solved_avg": 7.063,
+          "give_ups": 0,
+          "runs": 5,
+          "target_difficulty": 0.68,
+          "preferred_clue_complexity": 0.7201,
+          "topic_stats": {
+            "sports": {
+              "attempts": 10,
+              "correct": 8,
+              "accuracy": 0.8
+            },
+            "entertainment": {
+              "attempts": 10,
+              "correct": 7,
+              "accuracy": 0.7
+            },
+            "current_affairs": {
+              "attempts": 10,
+              "correct": 7,
+              "accuracy": 0.7
+            },
+            "other": {
+              "attempts": 10,
+              "correct": 8,
+              "accuracy": 0.8
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": 7,
+      "label": "adaptive_v7",
+      "topic_weights": {
+        "sports": 0.2789,
+        "entertainment": 0.2697,
+        "current_affairs": 0.258,
+        "other": 0.1934
+      },
+      "global_difficulty": 0.3612,
+      "clue_complexity": 0.3298,
+      "word_familiarity_target": 0.7242,
+      "max_word_length": 9,
+      "target_accuracy_low": 0.65,
+      "target_accuracy_high": 0.85,
+      "learning_rate": 0.35,
+      "flagged_clue_penalties": {
+        "AUTEUR": 0.65,
+        "BASALT": 0.45,
+        "EMBARGO": 0.45,
+        "ESTUARY": 0.45,
+        "REGATTA": 0.65,
+        "SEEDED": 0.45,
+        "CAUCUS": 0.45,
+        "DEFICIT": 0.45,
+        "QUORUM": 0.65,
+        "SENATE": 0.45,
+        "CENSUS": 0.45,
+        "PRISM": 0.45,
+        "SATIRE": 0.65,
+        "STRIKE": 0.45
+      },
+      "clue_tier_overrides": {
+        "AUTEUR": "medium",
+        "BASALT": "medium",
+        "EMBARGO": "medium",
+        "ESTUARY": "medium",
+        "REGATTA": "medium",
+        "SEEDED": "medium",
+        "CAUCUS": "easy",
+        "DEFICIT": "easy",
+        "QUORUM": "easy",
+        "SENATE": "easy",
+        "ENCORE": "medium",
+        "SERVE": "medium",
+        "ARENA": "medium",
+        "CORAL": "medium",
+        "LYRICS": "medium",
+        "RELAY": "medium",
+        "SCRIPT": "medium",
+        "SPRINT": "medium",
+        "TUNNEL": "medium",
+        "BATTERY": "medium",
+        "CHORUS": "medium",
+        "DERBY": "medium",
+        "NOVEL": "medium",
+        "OPERA": "medium",
+        "PENALTY": "medium",
+        "ROWING": "medium",
+        "CENSUS": "easy",
+        "PRISM": "easy",
+        "SATIRE": "easy",
+        "STRIKE": "easy"
+      },
+      "persona_profiles": {
+        "sports_fan": {
+          "attempts": 44,
+          "correct": 31,
+          "accuracy": 0.7045,
+          "accuracy_ema": 0.8164,
+          "words_solved_avg": 6.504,
+          "give_ups": 2,
+          "runs": 6,
+          "target_difficulty": 0.4136,
+          "preferred_clue_complexity": 0.4296,
+          "topic_stats": {
+            "sports": {
+              "attempts": 13,
+              "correct": 11,
+              "accuracy": 0.8462
+            },
+            "entertainment": {
+              "attempts": 11,
+              "correct": 8,
+              "accuracy": 0.7273
+            },
+            "current_affairs": {
+              "attempts": 12,
+              "correct": 7,
+              "accuracy": 0.5833
+            },
+            "other": {
+              "attempts": 8,
+              "correct": 5,
+              "accuracy": 0.625
+            }
+          }
+        },
+        "entertainment_fan": {
+          "attempts": 48,
+          "correct": 31,
+          "accuracy": 0.6458,
+          "accuracy_ema": 0.747,
+          "words_solved_avg": 5.976,
+          "give_ups": 1,
+          "runs": 6,
+          "target_difficulty": 0.4498,
+          "preferred_clue_complexity": 0.4571,
+          "topic_stats": {
+            "sports": {
+              "attempts": 13,
+              "correct": 9,
+              "accuracy": 0.6923
+            },
+            "entertainment": {
+              "attempts": 12,
+              "correct": 11,
+              "accuracy": 0.9167
+            },
+            "current_affairs": {
+              "attempts": 12,
+              "correct": 4,
+              "accuracy": 0.3333
+            },
+            "other": {
+              "attempts": 11,
+              "correct": 7,
+              "accuracy": 0.6364
+            }
+          }
+        },
+        "current_affairs_fan": {
+          "attempts": 48,
+          "correct": 33,
+          "accuracy": 0.6875,
+          "accuracy_ema": 0.6036,
+          "words_solved_avg": 4.828,
+          "give_ups": 0,
+          "runs": 6,
+          "target_difficulty": 0.5881,
+          "preferred_clue_complexity": 0.6085,
+          "topic_stats": {
+            "sports": {
+              "attempts": 13,
+              "correct": 9,
+              "accuracy": 0.6923
+            },
+            "entertainment": {
+              "attempts": 12,
+              "correct": 8,
+              "accuracy": 0.6667
+            },
+            "current_affairs": {
+              "attempts": 12,
+              "correct": 8,
+              "accuracy": 0.6667
+            },
+            "other": {
+              "attempts": 11,
+              "correct": 8,
+              "accuracy": 0.7273
+            }
+          }
+        }
+      }
+    }
+  ],
+  "persona_accuracy": {
+    "sports_fan": {
+      "attempts": 44,
+      "correct": 31,
+      "accuracy": 0.7045,
+      "give_ups": 2,
+      "runs": 6
+    },
+    "entertainment_fan": {
+      "attempts": 48,
+      "correct": 31,
+      "accuracy": 0.6458,
+      "give_ups": 1,
+      "runs": 6
+    },
+    "current_affairs_fan": {
+      "attempts": 48,
+      "correct": 33,
+      "accuracy": 0.6875,
+      "give_ups": 0,
+      "runs": 6
+    }
+  },
+  "topic_accuracy": {
+    "sports": {
+      "attempts": 39,
+      "correct": 29,
+      "accuracy": 0.7436,
+      "misses": 10,
+      "time_sum": 331.14
+    },
+    "entertainment": {
+      "attempts": 35,
+      "correct": 27,
+      "accuracy": 0.7714,
+      "misses": 8,
+      "time_sum": 302.91
+    },
+    "current_affairs": {
+      "attempts": 36,
+      "correct": 19,
+      "accuracy": 0.5278,
+      "misses": 17,
+      "time_sum": 377.7
+    },
+    "other": {
+      "attempts": 30,
+      "correct": 20,
+      "accuracy": 0.6667,
+      "misses": 10,
+      "time_sum": 285.43
+    }
+  },
+  "persona_topic_accuracy": {
+    "sports_fan": {
+      "sports": {
+        "attempts": 13,
+        "correct": 11,
+        "accuracy": 0.8462
+      },
+      "entertainment": {
+        "attempts": 11,
+        "correct": 8,
+        "accuracy": 0.7273
+      },
+      "current_affairs": {
+        "attempts": 12,
+        "correct": 7,
+        "accuracy": 0.5833
+      },
+      "other": {
+        "attempts": 8,
+        "correct": 5,
+        "accuracy": 0.625
+      }
+    },
+    "entertainment_fan": {
+      "sports": {
+        "attempts": 13,
+        "correct": 9,
+        "accuracy": 0.6923
+      },
+      "entertainment": {
+        "attempts": 12,
+        "correct": 11,
+        "accuracy": 0.9167
+      },
+      "current_affairs": {
+        "attempts": 12,
+        "correct": 4,
+        "accuracy": 0.3333
+      },
+      "other": {
+        "attempts": 11,
+        "correct": 7,
+        "accuracy": 0.6364
+      }
+    },
+    "current_affairs_fan": {
+      "sports": {
+        "attempts": 13,
+        "correct": 9,
+        "accuracy": 0.6923
+      },
+      "entertainment": {
+        "attempts": 12,
+        "correct": 8,
+        "accuracy": 0.6667
+      },
+      "current_affairs": {
+        "attempts": 12,
+        "correct": 8,
+        "accuracy": 0.6667
+      },
+      "other": {
+        "attempts": 11,
+        "correct": 8,
+        "accuracy": 0.7273
+      }
+    }
+  },
+  "clue_stats": {
+    "SEEDED": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 1,
+      "time_sum": 38.96,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "<BLANK_PASS>": 1,
+        "LEAGUE": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.3333
+    },
+    "REGATTA": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 0,
+      "time_sum": 37.22,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "OUTSIDE": 1,
+        "<BLANK_PASS>": 2
+      },
+      "quality_label": "repeated_mistakes",
+      "accuracy": 0.0
+    },
+    "CADRE": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 33.3,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "PARTY": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "EMBARGO": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 1,
+      "time_sum": 39.05,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "CHAMBER": 1,
+        "DEFAULT": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.3333
+    },
+    "ESTUARY": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 0,
+      "time_sum": 42.18,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "NETWORK": 1,
+        "<BLANK_PASS>": 1,
+        "DIGITAL": 1
+      },
+      "quality_label": "too_difficult",
+      "accuracy": 0.0
+    },
+    "AUTEUR": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 0,
+      "time_sum": 43.84,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "ARTIST": 1,
+        "COMEDY": 2
+      },
+      "quality_label": "repeated_mistakes",
+      "accuracy": 0.0
+    },
+    "CIPHER": {
+      "topic": "other",
+      "attempts": 2,
+      "correct": 1,
+      "time_sum": 23.82,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "SYSTEM": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.5
+    },
+    "BASALT": {
+      "topic": "other",
+      "attempts": 2,
+      "correct": 0,
+      "time_sum": 32.39,
+      "last_tier": "hard",
+      "wrong_guesses": {
+        "CARBON": 1,
+        "<BLANK_PASS>": 1
+      },
+      "quality_label": "too_difficult",
+      "accuracy": 0.0
+    },
+    "SENATE": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 1,
+      "time_sum": 32.72,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "BUDGET": 1,
+        "MARKET": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.3333
+    },
+    "VOTERS": {
+      "topic": "current_affairs",
+      "attempts": 6,
+      "correct": 6,
+      "time_sum": 55.39,
+      "last_tier": "medium",
+      "wrong_guesses": {},
+      "quality_label": "well_calibrated",
+      "accuracy": 1.0
+    },
+    "CHARTER": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 34.23,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "CHAMBER": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "DEFICIT": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 1,
+      "time_sum": 32.24,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "COUNTRY": 1,
+        "DEFAULT": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.3333
+    },
+    "CAUCUS": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 1,
+      "time_sum": 33.52,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "GLOBAL": 1,
+        "GROWTH": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.3333
+    },
+    "QUORUM": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 0,
+      "time_sum": 34.3,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "REFORM": 2,
+        "PUBLIC": 1
+      },
+      "quality_label": "repeated_mistakes",
+      "accuracy": 0.0
+    },
+    "SATIRE": {
+      "topic": "entertainment",
+      "attempts": 5,
+      "correct": 3,
+      "time_sum": 55.36,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "SERIES": 2
+      },
+      "quality_label": "repeated_mistakes",
+      "accuracy": 0.6
+    },
+    "TUNDRA": {
+      "topic": "other",
+      "attempts": 2,
+      "correct": 2,
+      "time_sum": 16.57,
+      "last_tier": "medium",
+      "wrong_guesses": {},
+      "quality_label": "well_calibrated",
+      "accuracy": 1.0
+    },
+    "SERVE": {
+      "topic": "sports",
+      "attempts": 6,
+      "correct": 5,
+      "time_sum": 51.01,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "DRIVE": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.8333
+    },
+    "STRIKE": {
+      "topic": "sports",
+      "attempts": 6,
+      "correct": 3,
+      "time_sum": 54.7,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "LEAGUE": 1,
+        "JERSEY": 1,
+        "PLAYER": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.5
+    },
+    "ASYLUM": {
+      "topic": "current_affairs",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 23.64,
+      "last_tier": "easy",
+      "wrong_guesses": {
+        "REFORM": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "CENSUS": {
+      "topic": "current_affairs",
+      "attempts": 6,
+      "correct": 3,
+      "time_sum": 59.28,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "REFORM": 1,
+        "GROWTH": 1,
+        "POLICY": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.5
+    },
+    "PRISM": {
+      "topic": "other",
+      "attempts": 6,
+      "correct": 3,
+      "time_sum": 55.94,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "CLOUD": 1,
+        "GLASS": 1,
+        "FIBER": 1
+      },
+      "quality_label": "ambiguous",
+      "accuracy": 0.5
+    },
+    "ENCORE": {
+      "topic": "entertainment",
+      "attempts": 6,
+      "correct": 5,
+      "time_sum": 48.38,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "POETRY": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.8333
+    },
+    "BIOPIC": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 23.1,
+      "last_tier": "easy",
+      "wrong_guesses": {
+        "SEQUEL": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "FOSSIL": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 25.63,
+      "last_tier": "easy",
+      "wrong_guesses": {
+        "SIGNAL": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "SPRINT": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 20.07,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "ARENA": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 19.69,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "RELAY": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 19.23,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "SCRIPT": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 17.58,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "CORAL": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 18.21,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "LYRICS": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 19.48,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "TUNNEL": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 22.49,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "LASER": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 25.72,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "well_calibrated",
+      "accuracy": 1.0
+    },
+    "DERBY": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 21.08,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "PENALTY": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 20.13,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "ROWING": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 20.0,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "OPERA": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 23.11,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "NOVEL": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 23.46,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "CAMEO": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 29.15,
+      "last_tier": "easy",
+      "wrong_guesses": {
+        "DEBUT": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    },
+    "CHORUS": {
+      "topic": "entertainment",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 19.47,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "BATTERY": {
+      "topic": "other",
+      "attempts": 3,
+      "correct": 3,
+      "time_sum": 22.42,
+      "last_tier": "easy",
+      "wrong_guesses": {},
+      "quality_label": "too_obvious",
+      "accuracy": 1.0
+    },
+    "VOLLEY": {
+      "topic": "sports",
+      "attempts": 3,
+      "correct": 2,
+      "time_sum": 29.11,
+      "last_tier": "medium",
+      "wrong_guesses": {
+        "LEAGUE": 1
+      },
+      "quality_label": "well_calibrated",
+      "accuracy": 0.6667
+    }
+  },
+  "incorrect_guess_patterns": {
+    "REGATTA": {
+      "OUTSIDE": 1,
+      "<BLANK_PASS>": 2
+    },
+    "EMBARGO": {
+      "CHAMBER": 1,
+      "DEFAULT": 1
+    },
+    "ESTUARY": {
+      "NETWORK": 1,
+      "<BLANK_PASS>": 1,
+      "DIGITAL": 1
+    },
+    "AUTEUR": {
+      "ARTIST": 1,
+      "COMEDY": 2
+    },
+    "CIPHER": {
+      "SYSTEM": 1
+    },
+    "BASALT": {
+      "CARBON": 1,
+      "<BLANK_PASS>": 1
+    },
+    "SEEDED": {
+      "<BLANK_PASS>": 1,
+      "LEAGUE": 1
+    },
+    "CADRE": {
+      "PARTY": 1
+    },
+    "SENATE": {
+      "BUDGET": 1,
+      "MARKET": 1
+    },
+    "DEFICIT": {
+      "COUNTRY": 1,
+      "DEFAULT": 1
+    },
+    "CAUCUS": {
+      "GLOBAL": 1,
+      "GROWTH": 1
+    },
+    "QUORUM": {
+      "REFORM": 2,
+      "PUBLIC": 1
+    },
+    "CHARTER": {
+      "CHAMBER": 1
+    },
+    "SATIRE": {
+      "SERIES": 2
+    },
+    "STRIKE": {
+      "LEAGUE": 1,
+      "JERSEY": 1,
+      "PLAYER": 1
+    },
+    "PRISM": {
+      "CLOUD": 1,
+      "GLASS": 1,
+      "FIBER": 1
+    },
+    "BIOPIC": {
+      "SEQUEL": 1
+    },
+    "ASYLUM": {
+      "REFORM": 1
+    },
+    "FOSSIL": {
+      "SIGNAL": 1
+    },
+    "CENSUS": {
+      "REFORM": 1,
+      "GROWTH": 1,
+      "POLICY": 1
+    },
+    "CAMEO": {
+      "DEBUT": 1
+    },
+    "VOLLEY": {
+      "LEAGUE": 1
+    },
+    "ENCORE": {
+      "POETRY": 1
+    },
+    "SERVE": {
+      "DRIVE": 1
+    }
+  },
+  "difficulty_preferences": {
+    "global_difficulty": 0.3612,
+    "clue_complexity": 0.3298,
+    "word_familiarity_target": 0.7242,
+    "max_word_length": 9
+  },
+  "learning_history": [
+    {
+      "puzzle_id": "cw-2027-01-01-v1-c8b46d",
+      "old_version": 1,
+      "new_version": 2,
+      "observations": {
+        "puzzle_id": "cw-2027-01-01-v1-c8b46d",
+        "overall_attempt_accuracy": 0.2273,
+        "overall_solve_rate": 0.2083,
+        "give_up_rate": 0.3333,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 1,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 2,
+            "attempt_accuracy": 0.3333,
+            "gave_up": true,
+            "give_up_topic": "entertainment"
+          },
+          "entertainment_fan": {
+            "words_solved": 2,
+            "attempt_accuracy": 0.25,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "current_affairs_fan": {
+            "words_solved": 1,
+            "attempt_accuracy": 0.125,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": 0.1667,
+          "entertainment": 0.0,
+          "current_affairs": 0.5,
+          "other": 0.1429
+        },
+        "long_word_accuracy": 0.1111,
+        "short_word_accuracy": 0.6667,
+        "difficulty_reason": "attempt accuracy (22.7%) below target band (65%\u201385%) and/or give-up rate (33.3%) > 0%",
+        "topic_reasons": {
+          "sports": "rebalancing toward equal persona anchor coverage",
+          "entertainment": "triggered 1 give-up(s); rebalancing toward equal persona anchor coverage",
+          "other": "low non-specialist accuracy (14%)"
+        },
+        "flagged_clues": [
+          {
+            "answer": "AUTEUR",
+            "topic": "entertainment",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.65"
+          },
+          {
+            "answer": "BASALT",
+            "topic": "other",
+            "label": "too_difficult",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "EMBARGO",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "ESTUARY",
+            "topic": "other",
+            "label": "too_difficult",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "REGATTA",
+            "topic": "sports",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.65"
+          },
+          {
+            "answer": "SEEDED",
+            "topic": "sports",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.68,
+          "new": 0.4918,
+          "delta": -0.1882
+        },
+        "clue_complexity": {
+          "old": 0.72,
+          "new": 0.4903,
+          "delta": -0.2297
+        },
+        "word_familiarity_target": {
+          "old": 0.38,
+          "new": 0.5773,
+          "delta": 0.1973
+        },
+        "max_word_length": {
+          "old": 9,
+          "new": 8,
+          "delta": -1
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.22,
+            "new": 0.2534,
+            "delta": 0.0334
+          },
+          "entertainment": {
+            "old": 0.22,
+            "new": 0.2053,
+            "delta": -0.0147
+          },
+          "current_affairs": {
+            "old": 0.3,
+            "new": 0.3204,
+            "delta": 0.0204
+          },
+          "other": {
+            "old": 0.26,
+            "new": 0.2209,
+            "delta": -0.0391
+          }
+        },
+        "clue_tier_overrides_count": 6,
+        "flagged_clues": [
+          {
+            "answer": "AUTEUR",
+            "topic": "entertainment",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.65"
+          },
+          {
+            "answer": "BASALT",
+            "topic": "other",
+            "label": "too_difficult",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "EMBARGO",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "ESTUARY",
+            "topic": "other",
+            "label": "too_difficult",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          },
+          {
+            "answer": "REGATTA",
+            "topic": "sports",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier hard->medium, penalty=0.65"
+          },
+          {
+            "answer": "SEEDED",
+            "topic": "sports",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier hard->medium, penalty=0.45"
+          }
+        ]
+      },
+      "explanation": "### Learning Cycle: v1 \u2192 v2 (`cw-2027-01-01-v1-c8b46d`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **20.8%** | Attempt accuracy: **22.7%** | Give-up rate: **33.3%**\n- `sports_fan`: 2/8 solved (33.3% attempt accuracy) \u2014 gave up on `entertainment`\n- `entertainment_fan`: 2/8 solved (25.0% attempt accuracy) \u2014 finished without giving up\n- `current_affairs_fan`: 1/8 solved (12.5% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: 17%, `entertainment`: 0%, `current_affairs`: 50%, `other`: 14%\n\n**2. What Changed & Why**\n- Reason: attempt accuracy (22.7%) below target band (65%\u201385%) and/or give-up rate (33.3%) > 0%\n- `global_difficulty`: `0.68` \u2192 `0.4918` (\u0394 `-0.1882`)\n- `clue_complexity`: `0.72` \u2192 `0.4903` (\u0394 `-0.2297`)\n- `word_familiarity_target`: `0.38` \u2192 `0.5773` (\u0394 `+0.1973`)\n- `max_word_length`: `9` \u2192 `8` (\u0394 `-1`)\n- `topic_weights`: `sports` 0.220\u21920.253 (+0.033), `entertainment` 0.220\u21920.205 (-0.015), `current_affairs` 0.300\u21920.320 (+0.020), `other` 0.260\u21920.221 (-0.039)\n- Flagged clues updated (6): `AUTEUR` (repeated_mistakes, clue_tier hard->medium, penalty=0.65); `BASALT` (too_difficult, clue_tier hard->medium, penalty=0.45); `EMBARGO` (ambiguous, clue_tier hard->medium, penalty=0.45); `ESTUARY` (too_difficult, clue_tier hard->medium, penalty=0.45); `REGATTA` (repeated_mistakes, clue_tier hard->medium, penalty=0.65); `SEEDED` (ambiguous, clue_tier hard->medium, penalty=0.45)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    },
+    {
+      "puzzle_id": "cw-2026-12-31-v2-df227b",
+      "old_version": 2,
+      "new_version": 3,
+      "observations": {
+        "puzzle_id": "cw-2026-12-31-v2-df227b",
+        "overall_attempt_accuracy": 0.5,
+        "overall_solve_rate": 0.4583,
+        "give_up_rate": 0.6667,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 2,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 2,
+            "attempt_accuracy": 0.3333,
+            "gave_up": true,
+            "give_up_topic": "current_affairs"
+          },
+          "entertainment_fan": {
+            "words_solved": 3,
+            "attempt_accuracy": 0.375,
+            "gave_up": true,
+            "give_up_topic": "current_affairs"
+          },
+          "current_affairs_fan": {
+            "words_solved": 6,
+            "attempt_accuracy": 0.75,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": null,
+          "entertainment": 0.5,
+          "current_affairs": 0.4444,
+          "other": 1.0
+        },
+        "long_word_accuracy": 0.5,
+        "short_word_accuracy": null,
+        "difficulty_reason": "attempt accuracy (50.0%) below target band (65%\u201385%) and/or give-up rate (66.7%) > 0%",
+        "topic_reasons": {
+          "entertainment": "rebalancing toward equal persona anchor coverage",
+          "current_affairs": "triggered 2 give-up(s)"
+        },
+        "flagged_clues": [
+          {
+            "answer": "CAUCUS",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "DEFICIT",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "QUORUM",
+            "topic": "current_affairs",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier medium->easy, penalty=0.65"
+          },
+          {
+            "answer": "SENATE",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.4918,
+          "new": 0.3521,
+          "delta": -0.1397
+        },
+        "clue_complexity": {
+          "old": 0.4903,
+          "new": 0.3233,
+          "delta": -0.167
+        },
+        "word_familiarity_target": {
+          "old": 0.5773,
+          "new": 0.7214,
+          "delta": 0.1441
+        },
+        "max_word_length": {
+          "old": 8,
+          "new": 8,
+          "delta": 0
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.2534,
+            "new": 0.2723,
+            "delta": 0.0189
+          },
+          "entertainment": {
+            "old": 0.2053,
+            "new": 0.2429,
+            "delta": 0.0376
+          },
+          "current_affairs": {
+            "old": 0.3204,
+            "new": 0.2475,
+            "delta": -0.0729
+          },
+          "other": {
+            "old": 0.2209,
+            "new": 0.2373,
+            "delta": 0.0164
+          }
+        },
+        "clue_tier_overrides_count": 10,
+        "flagged_clues": [
+          {
+            "answer": "CAUCUS",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "DEFICIT",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "QUORUM",
+            "topic": "current_affairs",
+            "label": "repeated_mistakes",
+            "accuracy": 0.0,
+            "action": "clue_tier medium->easy, penalty=0.65"
+          },
+          {
+            "answer": "SENATE",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.3333,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          }
+        ]
+      },
+      "explanation": "### Learning Cycle: v2 \u2192 v3 (`cw-2026-12-31-v2-df227b`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **45.8%** | Attempt accuracy: **50.0%** | Give-up rate: **66.7%**\n- `sports_fan`: 2/8 solved (33.3% attempt accuracy) \u2014 gave up on `current_affairs`\n- `entertainment_fan`: 3/8 solved (37.5% attempt accuracy) \u2014 gave up on `current_affairs`\n- `current_affairs_fan`: 6/8 solved (75.0% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: n/a, `entertainment`: 50%, `current_affairs`: 44%, `other`: 100%\n\n**2. What Changed & Why**\n- Reason: attempt accuracy (50.0%) below target band (65%\u201385%) and/or give-up rate (66.7%) > 0%\n- `global_difficulty`: `0.4918` \u2192 `0.3521` (\u0394 `-0.1397`)\n- `clue_complexity`: `0.4903` \u2192 `0.3233` (\u0394 `-0.167`)\n- `word_familiarity_target`: `0.5773` \u2192 `0.7214` (\u0394 `+0.1441`)\n- `max_word_length`: `8` \u2192 `8` (\u0394 `+0`)\n- `topic_weights`: `sports` 0.253\u21920.272 (+0.019), `entertainment` 0.205\u21920.243 (+0.038), `current_affairs` 0.320\u21920.247 (-0.073), `other` 0.221\u21920.237 (+0.016)\n- Flagged clues updated (4): `CAUCUS` (ambiguous, clue_tier medium->easy, penalty=0.45); `DEFICIT` (ambiguous, clue_tier medium->easy, penalty=0.45); `QUORUM` (repeated_mistakes, clue_tier medium->easy, penalty=0.65); `SENATE` (ambiguous, clue_tier medium->easy, penalty=0.45)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    },
+    {
+      "puzzle_id": "cw-2026-12-30-v3-0fd958",
+      "old_version": 3,
+      "new_version": 4,
+      "observations": {
+        "puzzle_id": "cw-2026-12-30-v3-0fd958",
+        "overall_attempt_accuracy": 0.75,
+        "overall_solve_rate": 0.75,
+        "give_up_rate": 0.0,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 5,
+            "attempt_accuracy": 0.625,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "entertainment_fan": {
+            "words_solved": 5,
+            "attempt_accuracy": 0.625,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "current_affairs_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": 0.8333,
+          "entertainment": 0.8333,
+          "current_affairs": 0.6667,
+          "other": 0.6667
+        },
+        "long_word_accuracy": null,
+        "short_word_accuracy": 0.8333,
+        "difficulty_reason": "accuracy (75.0%) inside sweet spot (65%\u201385%)",
+        "topic_reasons": {
+          "sports": "rebalancing toward equal persona anchor coverage",
+          "entertainment": "rebalancing toward equal persona anchor coverage",
+          "current_affairs": "rebalancing toward equal persona anchor coverage"
+        },
+        "flagged_clues": [
+          {
+            "answer": "ENCORE",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SERVE",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.3521,
+          "new": 0.3521,
+          "delta": 0.0
+        },
+        "clue_complexity": {
+          "old": 0.3233,
+          "new": 0.3233,
+          "delta": 0.0
+        },
+        "word_familiarity_target": {
+          "old": 0.7214,
+          "new": 0.7214,
+          "delta": 0.0
+        },
+        "max_word_length": {
+          "old": 8,
+          "new": 8,
+          "delta": 0
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.2723,
+            "new": 0.2696,
+            "delta": -0.0027
+          },
+          "entertainment": {
+            "old": 0.2429,
+            "new": 0.2479,
+            "delta": 0.005
+          },
+          "current_affairs": {
+            "old": 0.2475,
+            "new": 0.2513,
+            "delta": 0.0038
+          },
+          "other": {
+            "old": 0.2373,
+            "new": 0.2312,
+            "delta": -0.0061
+          }
+        },
+        "clue_tier_overrides_count": 12,
+        "flagged_clues": [
+          {
+            "answer": "ENCORE",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SERVE",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "explanation": "### Learning Cycle: v3 \u2192 v4 (`cw-2026-12-30-v3-0fd958`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **75.0%** | Attempt accuracy: **75.0%** | Give-up rate: **0.0%**\n- `sports_fan`: 5/8 solved (62.5% attempt accuracy) \u2014 finished without giving up\n- `entertainment_fan`: 5/8 solved (62.5% attempt accuracy) \u2014 finished without giving up\n- `current_affairs_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: 83%, `entertainment`: 83%, `current_affairs`: 67%, `other`: 67%\n\n**2. What Changed & Why**\n- Reason: accuracy (75.0%) inside sweet spot (65%\u201385%)\n- `global_difficulty`: `0.3521` \u2192 `0.3521` (\u0394 `+0.0`)\n- `clue_complexity`: `0.3233` \u2192 `0.3233` (\u0394 `+0.0`)\n- `word_familiarity_target`: `0.7214` \u2192 `0.7214` (\u0394 `+0.0`)\n- `max_word_length`: `8` \u2192 `8` (\u0394 `+0`)\n- `topic_weights`: `sports` 0.272\u21920.270 (-0.003), `entertainment` 0.243\u21920.248 (+0.005), `current_affairs` 0.247\u21920.251 (+0.004), `other` 0.237\u21920.231 (-0.006)\n- Flagged clues updated (2): `ENCORE` (too_obvious, clue_tier easy->medium); `SERVE` (too_obvious, clue_tier easy->medium)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    },
+    {
+      "puzzle_id": "cw-2026-12-29-v4-c3380b",
+      "old_version": 4,
+      "new_version": 5,
+      "observations": {
+        "puzzle_id": "cw-2026-12-29-v4-c3380b",
+        "overall_attempt_accuracy": 1.0,
+        "overall_solve_rate": 1.0,
+        "give_up_rate": 0.0,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "entertainment_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "current_affairs_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": 1.0,
+          "entertainment": 1.0,
+          "current_affairs": null,
+          "other": 1.0
+        },
+        "long_word_accuracy": null,
+        "short_word_accuracy": 1.0,
+        "difficulty_reason": "attempt accuracy (100.0%) exceeded upper band (85%) with 0 give-ups",
+        "topic_reasons": {
+          "sports": "rebalancing toward equal persona anchor coverage",
+          "entertainment": "rebalancing toward equal persona anchor coverage"
+        },
+        "flagged_clues": [
+          {
+            "answer": "ARENA",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "CORAL",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "LYRICS",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "RELAY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SCRIPT",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SPRINT",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "TUNNEL",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.3521,
+          "new": 0.3862,
+          "delta": 0.0341
+        },
+        "clue_complexity": {
+          "old": 0.3233,
+          "new": 0.3627,
+          "delta": 0.0394
+        },
+        "word_familiarity_target": {
+          "old": 0.7214,
+          "new": 0.6925,
+          "delta": -0.0289
+        },
+        "max_word_length": {
+          "old": 8,
+          "new": 9,
+          "delta": 1
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.2696,
+            "new": 0.2705,
+            "delta": 0.0009
+          },
+          "entertainment": {
+            "old": 0.2479,
+            "new": 0.2543,
+            "delta": 0.0064
+          },
+          "current_affairs": {
+            "old": 0.2513,
+            "new": 0.2475,
+            "delta": -0.0038
+          },
+          "other": {
+            "old": 0.2312,
+            "new": 0.2277,
+            "delta": -0.0035
+          }
+        },
+        "clue_tier_overrides_count": 19,
+        "flagged_clues": [
+          {
+            "answer": "ARENA",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "CORAL",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "LYRICS",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "RELAY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SCRIPT",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "SPRINT",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "TUNNEL",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "explanation": "### Learning Cycle: v4 \u2192 v5 (`cw-2026-12-29-v4-c3380b`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **100.0%** | Attempt accuracy: **100.0%** | Give-up rate: **0.0%**\n- `sports_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- `entertainment_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- `current_affairs_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: 100%, `entertainment`: 100%, `current_affairs`: n/a, `other`: 100%\n\n**2. What Changed & Why**\n- Reason: attempt accuracy (100.0%) exceeded upper band (85%) with 0 give-ups\n- `global_difficulty`: `0.3521` \u2192 `0.3862` (\u0394 `+0.0341`)\n- `clue_complexity`: `0.3233` \u2192 `0.3627` (\u0394 `+0.0394`)\n- `word_familiarity_target`: `0.7214` \u2192 `0.6925` (\u0394 `-0.0289`)\n- `max_word_length`: `8` \u2192 `9` (\u0394 `+1`)\n- `topic_weights`: `sports` 0.270\u21920.271 (+0.001), `entertainment` 0.248\u21920.254 (+0.006), `current_affairs` 0.251\u21920.247 (-0.004), `other` 0.231\u21920.228 (-0.004)\n- Flagged clues updated (7): `ARENA` (too_obvious, clue_tier easy->medium); `CORAL` (too_obvious, clue_tier easy->medium); `LYRICS` (too_obvious, clue_tier easy->medium); `RELAY` (too_obvious, clue_tier easy->medium); `SCRIPT` (too_obvious, clue_tier easy->medium); `SPRINT` (too_obvious, clue_tier easy->medium)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    },
+    {
+      "puzzle_id": "cw-2026-12-28-v5-d7d126",
+      "old_version": 5,
+      "new_version": 6,
+      "observations": {
+        "puzzle_id": "cw-2026-12-28-v5-d7d126",
+        "overall_attempt_accuracy": 0.9583,
+        "overall_solve_rate": 0.9583,
+        "give_up_rate": 0.0,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "entertainment_fan": {
+            "words_solved": 8,
+            "attempt_accuracy": 1.0,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "current_affairs_fan": {
+            "words_solved": 7,
+            "attempt_accuracy": 0.875,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": 1.0,
+          "entertainment": 0.9167,
+          "current_affairs": null,
+          "other": 1.0
+        },
+        "long_word_accuracy": 1.0,
+        "short_word_accuracy": 0.9167,
+        "difficulty_reason": "attempt accuracy (95.8%) exceeded upper band (85%) with 0 give-ups",
+        "topic_reasons": {
+          "sports": "rebalancing toward equal persona anchor coverage",
+          "entertainment": "rebalancing toward equal persona anchor coverage"
+        },
+        "flagged_clues": [
+          {
+            "answer": "BATTERY",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "CHORUS",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "DERBY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "NOVEL",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "OPERA",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "PENALTY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "ROWING",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.3862,
+          "new": 0.4108,
+          "delta": 0.0246
+        },
+        "clue_complexity": {
+          "old": 0.3627,
+          "new": 0.3911,
+          "delta": 0.0284
+        },
+        "word_familiarity_target": {
+          "old": 0.6925,
+          "new": 0.6717,
+          "delta": -0.0208
+        },
+        "max_word_length": {
+          "old": 9,
+          "new": 9,
+          "delta": 0
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.2705,
+            "new": 0.2716,
+            "delta": 0.0011
+          },
+          "entertainment": {
+            "old": 0.2543,
+            "new": 0.2595,
+            "delta": 0.0052
+          },
+          "current_affairs": {
+            "old": 0.2475,
+            "new": 0.2442,
+            "delta": -0.0033
+          },
+          "other": {
+            "old": 0.2277,
+            "new": 0.2247,
+            "delta": -0.003
+          }
+        },
+        "clue_tier_overrides_count": 26,
+        "flagged_clues": [
+          {
+            "answer": "BATTERY",
+            "topic": "other",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "CHORUS",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "DERBY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "NOVEL",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "OPERA",
+            "topic": "entertainment",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "PENALTY",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          },
+          {
+            "answer": "ROWING",
+            "topic": "sports",
+            "label": "too_obvious",
+            "accuracy": 1.0,
+            "action": "clue_tier easy->medium"
+          }
+        ]
+      },
+      "explanation": "### Learning Cycle: v5 \u2192 v6 (`cw-2026-12-28-v5-d7d126`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **95.8%** | Attempt accuracy: **95.8%** | Give-up rate: **0.0%**\n- `sports_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- `entertainment_fan`: 8/8 solved (100.0% attempt accuracy) \u2014 finished without giving up\n- `current_affairs_fan`: 7/8 solved (87.5% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: 100%, `entertainment`: 92%, `current_affairs`: n/a, `other`: 100%\n\n**2. What Changed & Why**\n- Reason: attempt accuracy (95.8%) exceeded upper band (85%) with 0 give-ups\n- `global_difficulty`: `0.3862` \u2192 `0.4108` (\u0394 `+0.0246`)\n- `clue_complexity`: `0.3627` \u2192 `0.3911` (\u0394 `+0.0284`)\n- `word_familiarity_target`: `0.6925` \u2192 `0.6717` (\u0394 `-0.0208`)\n- `max_word_length`: `9` \u2192 `9` (\u0394 `+0`)\n- `topic_weights`: `sports` 0.271\u21920.272 (+0.001), `entertainment` 0.254\u21920.260 (+0.005), `current_affairs` 0.247\u21920.244 (-0.003), `other` 0.228\u21920.225 (-0.003)\n- Flagged clues updated (7): `BATTERY` (too_obvious, clue_tier easy->medium); `CHORUS` (too_obvious, clue_tier easy->medium); `DERBY` (too_obvious, clue_tier easy->medium); `NOVEL` (too_obvious, clue_tier easy->medium); `OPERA` (too_obvious, clue_tier easy->medium); `PENALTY` (too_obvious, clue_tier easy->medium)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    },
+    {
+      "puzzle_id": "cw-2027-01-01-v6-30deaf",
+      "old_version": 6,
+      "new_version": 7,
+      "observations": {
+        "puzzle_id": "cw-2027-01-01-v6-30deaf",
+        "overall_attempt_accuracy": 0.5833,
+        "overall_solve_rate": 0.5833,
+        "give_up_rate": 0.0,
+        "give_up_topics": {
+          "sports": 0,
+          "entertainment": 0,
+          "current_affairs": 0,
+          "other": 0
+        },
+        "persona_summary": {
+          "sports_fan": {
+            "words_solved": 6,
+            "attempt_accuracy": 0.75,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "entertainment_fan": {
+            "words_solved": 5,
+            "attempt_accuracy": 0.625,
+            "gave_up": false,
+            "give_up_topic": null
+          },
+          "current_affairs_fan": {
+            "words_solved": 3,
+            "attempt_accuracy": 0.375,
+            "gave_up": false,
+            "give_up_topic": null
+          }
+        },
+        "topic_accuracy": {
+          "sports": 0.5556,
+          "entertainment": 0.6667,
+          "current_affairs": 0.6667,
+          "other": 0.3333
+        },
+        "long_word_accuracy": null,
+        "short_word_accuracy": 0.5,
+        "difficulty_reason": "attempt accuracy (58.3%) below target band (65%\u201385%) and/or give-up rate (0.0%) > 0%",
+        "topic_reasons": {
+          "sports": "rebalancing toward equal persona anchor coverage",
+          "entertainment": "rebalancing toward equal persona anchor coverage",
+          "current_affairs": "rebalancing toward equal persona anchor coverage",
+          "other": "low non-specialist accuracy (33%)"
+        },
+        "flagged_clues": [
+          {
+            "answer": "CENSUS",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "PRISM",
+            "topic": "other",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "SATIRE",
+            "topic": "entertainment",
+            "label": "repeated_mistakes",
+            "accuracy": 0.6,
+            "action": "clue_tier medium->easy, penalty=0.65"
+          },
+          {
+            "answer": "STRIKE",
+            "topic": "sports",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          }
+        ]
+      },
+      "diff": {
+        "global_difficulty": {
+          "old": 0.4108,
+          "new": 0.3612,
+          "delta": -0.0496
+        },
+        "clue_complexity": {
+          "old": 0.3911,
+          "new": 0.3298,
+          "delta": -0.0613
+        },
+        "word_familiarity_target": {
+          "old": 0.6717,
+          "new": 0.7242,
+          "delta": 0.0525
+        },
+        "max_word_length": {
+          "old": 9,
+          "new": 9,
+          "delta": 0
+        },
+        "topic_weights": {
+          "sports": {
+            "old": 0.2716,
+            "new": 0.2789,
+            "delta": 0.0073
+          },
+          "entertainment": {
+            "old": 0.2595,
+            "new": 0.2697,
+            "delta": 0.0102
+          },
+          "current_affairs": {
+            "old": 0.2442,
+            "new": 0.258,
+            "delta": 0.0138
+          },
+          "other": {
+            "old": 0.2247,
+            "new": 0.1934,
+            "delta": -0.0313
+          }
+        },
+        "clue_tier_overrides_count": 30,
+        "flagged_clues": [
+          {
+            "answer": "CENSUS",
+            "topic": "current_affairs",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "PRISM",
+            "topic": "other",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          },
+          {
+            "answer": "SATIRE",
+            "topic": "entertainment",
+            "label": "repeated_mistakes",
+            "accuracy": 0.6,
+            "action": "clue_tier medium->easy, penalty=0.65"
+          },
+          {
+            "answer": "STRIKE",
+            "topic": "sports",
+            "label": "ambiguous",
+            "accuracy": 0.5,
+            "action": "clue_tier medium->easy, penalty=0.45"
+          }
+        ]
+      },
+      "explanation": "**AI Summary (Groq):** The agent\u2019s overall solve and attempt accuracy plateaued at **58.3\u202f%** (below the **65\u202f%\u201385\u202f%** target) with a **0.0\u202f%** give\u2011up rate, leading to a cut in **global_difficulty** by **\u20110.0496**, a reduction in **clue_complexity** by **\u20110.0613**, and an increase in **word_familiarity_target** by **+0.0525**. Topic\u2011weight adjustments (+0.007 for sports, +0.010 for entertainment, +0.014 for current_affairs, \u20130.031 for other) and the re\u2011tiering of four ambiguous clues (penalties\u202f0.45\u20130.65) will make the next puzzle clearer and give each persona stronger early anchors.\n\n### Learning Cycle: v6 \u2192 v7 (`cw-2027-01-01-v6-30deaf`)\n\n**1. What the Agent Observed**\n- Overall solve rate: **58.3%** | Attempt accuracy: **58.3%** | Give-up rate: **0.0%**\n- `sports_fan`: 6/8 solved (75.0% attempt accuracy) \u2014 finished without giving up\n- `entertainment_fan`: 5/8 solved (62.5% attempt accuracy) \u2014 finished without giving up\n- `current_affairs_fan`: 3/8 solved (37.5% attempt accuracy) \u2014 finished without giving up\n- Topic accuracy: `sports`: 56%, `entertainment`: 67%, `current_affairs`: 67%, `other`: 33%\n\n**2. What Changed & Why**\n- Reason: attempt accuracy (58.3%) below target band (65%\u201385%) and/or give-up rate (0.0%) > 0%\n- `global_difficulty`: `0.4108` \u2192 `0.3612` (\u0394 `-0.0496`)\n- `clue_complexity`: `0.3911` \u2192 `0.3298` (\u0394 `-0.0613`)\n- `word_familiarity_target`: `0.6717` \u2192 `0.7242` (\u0394 `+0.0525`)\n- `max_word_length`: `9` \u2192 `9` (\u0394 `+0`)\n- `topic_weights`: `sports` 0.272\u21920.279 (+0.007), `entertainment` 0.260\u21920.270 (+0.010), `current_affairs` 0.244\u21920.258 (+0.014), `other` 0.225\u21920.193 (-0.031)\n- Flagged clues updated (4): `CENSUS` (ambiguous, clue_tier medium->easy, penalty=0.45); `PRISM` (ambiguous, clue_tier medium->easy, penalty=0.45); `SATIRE` (repeated_mistakes, clue_tier medium->easy, penalty=0.65); `STRIKE` (ambiguous, clue_tier medium->easy, penalty=0.45)\n\n**3. How the Next Puzzle Will Differ**\n- Higher word familiarity and calibrated clue complexity shift borderline words into clearer tiers.\n- Rebalanced topic weights give each persona reliable early anchor clues to reduce streak give-ups."
+    }
+  ],
+  "recent_answers": [
+    "LASER",
+    "LYRICS",
+    "SCRIPT",
+    "SPRINT",
+    "RELAY",
+    "TUNNEL",
+    "CORAL",
+    "ARENA",
+    "CHORUS",
+    "CAMEO",
+    "BATTERY",
+    "OPERA",
+    "PENALTY",
+    "ROWING",
+    "NOVEL",
+    "DERBY",
+    "VOLLEY",
+    "VOTERS",
+    "SATIRE",
+    "PRISM",
+    "ENCORE",
+    "CENSUS",
+    "SERVE",
+    "STRIKE"
+  ]
+}

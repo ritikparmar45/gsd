@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "cw-2027-01-01-v1-c8b46d",
+  "news_date": "2027-01-01",
+  "grid": [
+    "BASALT###",
+    "##E####C#",
+    "#REGATTA#",
+    "C#D#U##D#",
+    "I#ESTUARY",
+    "P#D#E##E#",
+    "H###U####",
+    "EMBARGO##",
+    "R########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BASALT",
+      "clue": "Mafic rock pillar marking an ancient cooled flow",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Volcanic basalt columns draw geologists to coastal quarry",
+        "url": "https://demo.dubdub-news.example/2027-01-01/other-volcanic-basalt-columns",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SEEDED",
+      "clue": "Given protected placement across the opening rounds",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Returning champion enters open draw top seeded",
+        "url": "https://demo.dubdub-news.example/2027-01-01/sports-top-seeded-champion",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "CADRE",
+      "clue": "Trained nucleus deployed to inspect crisis supply lines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Ministry trains small cadre of disaster-response auditors",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-disaster-auditors-cadre",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "REGATTA",
+      "clue": "Buoy-rounding maritime meet decided by brisk coastal gusts",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Autumn bay regatta draws forty sailing crews",
+        "url": "https://demo.dubdub-news.example/2027-01-01/sports-autumn-bay-regatta",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "AUTEUR",
+      "clue": "Personal-stamp director whose framing marks every frame",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Retrospective honors reclusive European auteur",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ent-european-auteur-retrospective",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CIPHER",
+      "clue": "Masked script cracked through shifted-letter clues",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Archivists crack wartime cipher hidden in postcard",
+        "url": "https://demo.dubdub-news.example/2027-01-01/other-wartime-cipher-cracked",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ESTUARY",
+      "clue": "Tide-washed river outlet reborn behind breached dikes",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Migratory birds return early to restored tidal estuary",
+        "url": "https://demo.dubdub-news.example/2027-01-01/other-tidal-estuary-birds",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "EMBARGO",
+      "clue": "Trade restriction weighed with legacy-gear exemptions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Bloc weighs partial embargo on restricted chip gear",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-partial-chip-embargo",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SEEDED"
+        },
+        {
+          "word": "4A",
+          "guess": "OUTSIDE"
+        },
+        {
+          "word": "3D",
+          "guess": "CADRE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "7A",
+          "guess": "NETWORK"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTIST"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "8A",
+          "guess": "EMBARGO"
+        },
+        {
+          "word": "6D",
+          "guess": "SYSTEM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "CARBON"
+        },
+        {
+          "word": "3D",
+          "guess": "CADRE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "DEFAULT"
+        },
+        {
+          "word": "3D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "6D",
+          "guess": "CIPHER"
+        },
+        {
+          "word": "7A",
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 1
+    }
+  ]
+}

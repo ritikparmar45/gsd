@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cw-2026-12-28-v5-d7d126",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#CHORUS##",
+    "#A#####B#",
+    "#M#OPERA#",
+    "#E##E##T#",
+    "ROWING#T#",
+    "####A##E#",
+    "NOVEL##R#",
+    "####T##Y#",
+    "DERBY####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CHORUS",
+      "clue": "Repeated catchy part of a song that listeners sing along to",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Viral pop chorus fuels weekend dance challenge",
+        "url": "https://demo.dubdub-news.example/2026-12-28/ent-viral-pop-chorus",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "CAMEO",
+      "clue": "Brief surprise appearance by a famous person in a movie",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Director surprises fans with uncredited diner cameo",
+        "url": "https://demo.dubdub-news.example/2026-12-28/ent-director-diner-cameo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BATTERY",
+      "clue": "Device that stores chemical energy and powers phones or EVs",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Sodium battery prototype handles subzero town tests",
+        "url": "https://demo.dubdub-news.example/2026-12-28/other-sodium-battery-test",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "OPERA",
+      "clue": "Stage play in which characters sing their lines with an orchestra",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Modernized opera sells out historic city theater",
+        "url": "https://demo.dubdub-news.example/2026-12-28/ent-modern-opera-sellout",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PENALTY",
+      "clue": "Free shot from the spot after a foul inside the box",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Goalkeeper saves stoppage-time penalty to steal point",
+        "url": "https://demo.dubdub-news.example/2026-12-28/sports-keeper-saves-penalty",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ROWING",
+      "clue": "Water sport where athletes propel a boat using oars",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Coastal rowing pair claims surprise regatta gold",
+        "url": "https://demo.dubdub-news.example/2026-12-28/sports-coastal-rowing-gold",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "NOVEL",
+      "clue": "Long fictional book that tells a story",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Debut mystery novel lands major studio film option",
+        "url": "https://demo.dubdub-news.example/2026-12-28/ent-debut-mystery-novel",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DERBY",
+      "clue": "Big match played between two rival teams from the same city",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Local rivals draw fiercely contested city derby",
+        "url": "https://demo.dubdub-news.example/2026-12-28/sports-local-rivals-derby",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DERBY"
+        },
+        {
+          "word": "4D",
+          "guess": "PENALTY"
+        },
+        {
+          "word": "5A",
+          "guess": "ROWING"
+        },
+        {
+          "word": "3A",
+          "guess": "OPERA"
+        },
+        {
+          "word": "6A",
+          "guess": "NOVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "CAMEO"
+        },
+        {
+          "word": "1A",
+          "guess": "CHORUS"
+        },
+        {
+          "word": "2D",
+          "guess": "BATTERY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NOVEL"
+        },
+        {
+          "word": "3A",
+          "guess": "OPERA"
+        },
+        {
+          "word": "1D",
+          "guess": "CAMEO"
+        },
+        {
+          "word": "1A",
+          "guess": "CHORUS"
+        },
+        {
+          "word": "4D",
+          "guess": "PENALTY"
+        },
+        {
+          "word": "5A",
+          "guess": "ROWING"
+        },
+        {
+          "word": "2D",
+          "guess": "BATTERY"
+        },
+        {
+          "word": "7A",
+          "guess": "DERBY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BATTERY"
+        },
+        {
+          "word": "3A",
+          "guess": "OPERA"
+        },
+        {
+          "word": "1D",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "7A",
+          "guess": "DERBY"
+        },
+        {
+          "word": "1A",
+          "guess": "CHORUS"
+        },
+        {
+          "word": "4D",
+          "guess": "PENALTY"
+        },
+        {
+          "word": "6A",
+          "guess": "NOVEL"
+        },
+        {
+          "word": "5A",
+          "guess": "ROWING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

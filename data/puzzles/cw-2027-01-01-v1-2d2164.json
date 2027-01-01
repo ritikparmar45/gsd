@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "cw-2027-01-01-v1-2d2164",
+  "news_date": "2027-01-01",
+  "grid": [
+    "###CAUCUS",
+    "######A##",
+    "####D#D#S",
+    "#AUTEUR#T",
+    "#P##T#E#I",
+    "CIPHER##P",
+    "#A##N###E",
+    "#R##T###N",
+    "#Y#SEEDED"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "CAUCUS",
+      "clue": "Gymnasium assembly shaping a party's policy slate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Regional party caucus drafts winter housing platform",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-party-caucus-housing",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CADRE",
+      "clue": "Trained nucleus deployed to inspect crisis supply lines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Ministry trains small cadre of disaster-response auditors",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-disaster-auditors-cadre",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DETENTE",
+      "clue": "Diplomatic relaxation following two silent years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] Observers note cautious detente after hotline restart",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-cautious-detente-hotline",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "STIPEND",
+      "clue": "Targeted living grant crafted to ease clinic vacancies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "[DEMO] State approves training stipend for rural nurses",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ca-rural-nurses-stipend",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "AUTEUR",
+      "clue": "Personal-stamp director whose framing marks every frame",
+      "topic": "entertainment",
+      "source": {
+        "title": "[DEMO] Retrospective honors reclusive European auteur",
+        "url": "https://demo.dubdub-news.example/2027-01-01/ent-european-auteur-retrospective",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "APIARY",
+      "clue": "Wooden colony yard buzzing over nearby clover beds",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Rooftop apiary thrives beside botanical conservatory",
+        "url": "https://demo.dubdub-news.example/2027-01-01/other-rooftop-apiary-hives",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CIPHER",
+      "clue": "Masked script cracked through shifted-letter clues",
+      "topic": "other",
+      "source": {
+        "title": "[DEMO] Archivists crack wartime cipher hidden in postcard",
+        "url": "https://demo.dubdub-news.example/2027-01-01/other-wartime-cipher-cracked",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SEEDED",
+      "clue": "Given protected placement across the opening rounds",
+      "topic": "sports",
+      "source": {
+        "title": "[DEMO] Returning champion enters open draw top seeded",
+        "url": "https://demo.dubdub-news.example/2027-01-01/sports-top-seeded-champion",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "JERSEY"
+        },
+        {
+          "word": "2D",
+          "guess": "PRESS"
+        },
+        {
+          "word": "1A",
+          "guess": "CAUCUS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "DETENTE"
+        },
+        {
+          "word": "5D",
+          "guess": "GENOME"
+        },
+        {
+          "word": "6A",
+          "guess": "SYSTEM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DIRECT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "STIPEND"
+        },
+        {
+          "word": "1A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "2D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "6A",
+          "guess": "CIPHER"
+        },
+        {
+          "word": "5D",
+          "guess": "CARBON"
+        },
+        {
+          "word": "7A",
+          "guess": "DEFEND"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}
